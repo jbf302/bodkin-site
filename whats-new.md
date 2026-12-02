@@ -4,6 +4,36 @@ title: What's New
 permalink: /whats-new/
 description: What's new in each version of Bodkin, the needlepoint and cross-stitch app for iPhone and iPad.
 ---
+## Version 1.4
+
+### Twelve languages, and metric too
+Bodkin now speaks English, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Japanese, Korean, Traditional Chinese, Polish and Swedish.
+
+- Finished sizes, canvas and Aida cuts, margins, stretcher bars, hoops and thread lengths appear in centimetres and metres on metric locales (with inches and yards in the US and UK).
+- Block lettering now includes accented European letters, and Classic and Script support Japanese, Korean and Chinese lettering.
+- Shopping links go to your local Amazon store, and Home → Settings adds a Language shortcut.
+
+### Import PDF charts
+Most purchased cross-stitch and needlepoint charts arrive as PDFs. Bodkin now reads them on your device, alongside .oxs files, so you can track them right away.
+
+- Opens charts made by chart programs like MacStitch, KG-Chart, PCStitch, cross-stitch.com and Spriter, plus color charts pasted into a PDF as a picture.
+- Joins multi-page charts, reads rotated pages upright, and imports backstitch along with its key rows.
+- Check the Key lists every thread number found (flagged ones first) so you can fix a misread color before importing.
+- Open a PDF straight into Bodkin from Files, Mail or AirDrop. Your first imported chart file is free.
+
+### More tools in Design mode
+- Shapes, mirror drawing and selection (Bodkin Pro): draw lines, rectangles and ovals; paint mirrored left-to-right, top-to-bottom or in all four corners; select an area or color to move, copy, paste, flip, turn or delete.
+- Canvas Size: change the mesh or Aida count after creating a canvas, resize it from any edge or corner, or crop away the bare border around your design.
+- Trace a Photo: lay a reference photo over your canvas at faint, medium or strong opacity and paint right over it.
+
+### Better photo conversion
+Photo-to-canvas conversion now gives more of its color budget to where people look, smooths noisy textures while keeping edges sharp, and keeps eyes intact on portraits and pets.
+
+### Stitch guides
+- Plan decorative stitches right on your design: in Design mode, pick Stitch Guide to assign stitches to any color area or brush individual squares (requires the Stitch Pack or Bodkin Pro).
+- Unworked squares show a faint preview of the stitch motif, and the needle follows the guide as you stitch. Without the Stitch Pack, the base stitch still counts as done.
+- Sailboat, Rainbow and Lighthouse now include built-in stitch guides to try out right away.
+
 ## Version 1.3
 
 ### Cross-stitch, as a craft of its own
