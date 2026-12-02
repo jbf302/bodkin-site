@@ -12,6 +12,10 @@ Plain-words how-tos for both crafts, and calculators for the math.
 - [Basketweave, continental or half cross: which tent stitch?]({{ '/learn/tent-stitch-basketweave-continental-half-cross/' | relative_url }}): needlepoint's three ways to work a tent stitch, compared.
 - [Quarter and three-quarter stitches explained]({{ '/learn/quarter-and-three-quarter-stitches/' | relative_url }}): fractional stitches on the chart and on Aida.
 
+## Free patterns
+
+- [Free cross-stitch and needlepoint patterns]({{ '/free-patterns/' | relative_url }}): printable PDF charts with DMC numbers.
+
 ## Calculators
 
 - [Thread calculator]({{ '/tools/thread-calculator/' | relative_url }}): yards and skeins of wool, pearl cotton or floss for any stitch count.

@@ -1,0 +1,49 @@
+# Written by _tools/make_patterns.py
+- id: strawberry
+  name: "Strawberry"
+  blurb: "A juicy little berry — a perfect first project."
+  width: 22
+  height: 22
+  colors: 8
+- id: heart
+  name: "Sweetheart"
+  blurb: "A plump heart for a pincushion or ornament."
+  width: 19
+  height: 18
+  colors: 5
+- id: kitty
+  name: "Marmalade Cat"
+  blurb: "A ginger tabby with green eyes and a pink nose."
+  width: 22
+  height: 22
+  colors: 7
+- id: mushroom
+  name: "Toadstool"
+  blurb: "A storybook mushroom with a spotty cap."
+  width: 22
+  height: 23
+  colors: 6
+- id: bee
+  name: "Bumblebee"
+  blurb: "A fuzzy striped bee — bold blocks of color, easy to follow."
+  width: 20
+  height: 21
+  colors: 6
+- id: whale
+  name: "Spouting Whale"
+  blurb: "A happy blue whale splashing over the waves."
+  width: 22
+  height: 22
+  colors: 7
+- id: gingerbread
+  name: "Gingerbread Man"
+  blurb: "A cheeky cookie with white icing and gumdrop buttons."
+  width: 26
+  height: 35
+  colors: 7
+- id: snowman
+  name: "Snowman"
+  blurb: "A jolly snowman in a top hat and red scarf. Good all winter long."
+  width: 30
+  height: 38
+  colors: 8

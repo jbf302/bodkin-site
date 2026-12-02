@@ -49,6 +49,6 @@ description: Bodkin is a needlepoint and cross-stitch app for iPhone and iPad. S
 <dt>Do I need an account?</dt><dd>No. Your projects stay on your device, and the app doesn't collect any data or show ads. See the <a href="{{ '/privacy/' | relative_url }}">privacy policy</a>.</dd>
 </dl>
 
-Turn a [photo into a needlepoint canvas or cross-stitch pattern]({{ '/photo-to-needlepoint/' | relative_url }}), [track a cross-stitch pattern]({{ '/cross-stitch-pattern-tracker/' | relative_url }}) you're stitching for real, or [learn needlepoint and cross-stitch]({{ '/learn-needlepoint/' | relative_url }}) from scratch. The [Learn]({{ '/learn/' | relative_url }}) pages have free how-tos and thread and canvas size calculators.
+Turn a [photo into a needlepoint canvas or cross-stitch pattern]({{ '/photo-to-needlepoint/' | relative_url }}), [track a cross-stitch pattern]({{ '/cross-stitch-pattern-tracker/' | relative_url }}) you're stitching for real, or [learn needlepoint and cross-stitch]({{ '/learn-needlepoint/' | relative_url }}) from scratch. Download [free patterns]({{ '/free-patterns/' | relative_url }}) to stitch for real. The [Learn]({{ '/learn/' | relative_url }}) pages have free how-tos and thread and canvas size calculators.
 
 New to Bodkin? The [guide]({{ '/guide/' | relative_url }}) shows what every button does. What's in the latest version? See [what's new]({{ '/whats-new/' | relative_url }}). Press or creator? Grab images and video from the [press kit]({{ '/press/' | relative_url }}). Need help? See [support]({{ '/support/' | relative_url }}).
