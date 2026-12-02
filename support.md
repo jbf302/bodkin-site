@@ -42,4 +42,6 @@ Questions, bugs, or ideas: [bodkin.support@gmail.com](mailto:bodkin.support@gmai
 
 **Accessibility:** Bodkin works with VoiceOver (including stitching), Voice Control, Dynamic Type, Increase Contrast, Reduce Motion and Smart Invert. If something gets in your way, please email us.
 
+How-tos for every part of the app are in the [Bodkin guide]({{ '/guide/' | relative_url }}).
+
 See the [privacy policy]({{ '/privacy/' | relative_url }}).
