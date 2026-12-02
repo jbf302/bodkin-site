@@ -66,3 +66,4 @@ table.ref th{background:var(--cream)}
 .pattern figcaption{display:flex;flex-direction:column;gap:.2rem;margin-top:.6rem;font-size:.92rem}
 .pattern figcaption span{color:var(--muted)}.pattern .meta{font-size:.82rem}
 .pattern .dl{align-self:flex-start;margin-top:.4rem;background:var(--teal);color:#fff;padding:.35rem .8rem;border-radius:8px;font-weight:600;text-decoration:none}
+.diagram{margin:1.2rem 0 1.6rem}.diagram img{width:100%;height:auto;display:block;border:1px solid #eee5d3;border-radius:12px;background:#fff}.diagram figcaption{font-size:.88rem;color:var(--muted);margin-top:.4rem}
