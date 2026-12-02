@@ -1,2 +1,22 @@
 <meta name="apple-itunes-app" content="app-id={{ site.app_store_id }}">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+{%- if page.url == "/" and site.app_store_url %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Bodkin: Stitch Studio",
+  "alternateName": "Bodkin",
+  "description": {{ page.description | jsonify }},
+  "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
+  "applicationCategory": "LifestyleApplication",
+  "url": {{ "/" | absolute_url | jsonify }},
+  "downloadUrl": {{ site.app_store_url | jsonify }},
+  "installUrl": {{ site.app_store_url | jsonify }},
+  "image": {{ "/assets/link-card.png" | absolute_url | jsonify }},
+  "screenshot": {{ "/assets/img/iphone/01-stitch.jpg" | absolute_url | jsonify }},
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "inLanguage": ["en", "de", "fr", "es", "it", "pt-BR", "nl", "ja", "ko", "zh-Hant", "pl", "sv"]
+}
+</script>
+{%- endif %}
