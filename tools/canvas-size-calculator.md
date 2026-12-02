@@ -27,6 +27,8 @@ Charts give their size in **stitches**. How big that is in inches depends on you
 
 To make a design bigger or smaller without changing the chart, change the count. Coarser canvas (10 or 12 mesh) stitches up larger and faster; finer (18 mesh, or 16 and 18 count Aida) gives a smaller piece with more detail.
 
+New to the terms? See [what mesh and Aida count mean]({{ '/learn/what-is-mesh-and-aida-count/' | relative_url }}).
+
 ## Needle sizes
 
 Tapestry needles have a blunt tip that slips between threads. The higher the number, the finer the needle.

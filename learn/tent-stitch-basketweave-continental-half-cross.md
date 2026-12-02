@@ -51,6 +51,6 @@ Half cross looks the same from the front, but on the back it leaves only short v
 
 [Bodkin]({{ '/' | relative_url }}) lets you try all of this on your iPhone or iPad. The **Basketweave Fill** tool fills an area in diagonal rows from the upper right, the way basketweave is really worked. In **Hand-Stitched** mode, zigzag from hole to hole to work a row the way you would continental. Needlepoint 101 has a practice swatch for every stitch.
 
-How much yarn will your canvas take? Try the [thread calculator]({{ '/tools/thread-calculator/' | relative_url }}).
+Next: [how to start and end a thread without a knot]({{ '/learn/how-to-start-and-end-a-thread/' | relative_url }}), and [how to block]({{ '/learn/how-to-block-needlepoint/' | relative_url }}) your finished piece. How much yarn will your canvas take? Try the [thread calculator]({{ '/tools/thread-calculator/' | relative_url }}).
 
 {% include get-app.html %}
