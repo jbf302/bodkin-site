@@ -52,4 +52,6 @@ Open it from the ⋯ menu in any project, from a project's menu on the home scre
 
 Imported charts are the designer's work, so for those Bodkin gives the shopping list but doesn't print the chart.
 
+How big will it be, and how much thread? Try the [canvas size]({{ '/tools/canvas-size-calculator/' | relative_url }}) and [thread]({{ '/tools/thread-calculator/' | relative_url }}) calculators.
+
 {% include guide-nav.html %}

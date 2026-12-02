@@ -16,4 +16,6 @@ New to Bodkin? Start with the home screen and the stitching screen. Everything e
 <a href="{{ '/guide/photo-to-pattern/' | relative_url }}"><strong>Photo to pattern, and stitch it for real</strong><span>Turn a photo into a canvas or chart, then get the shopping list and a printable chart.</span></a>
 </div>
 
+New to the craft itself? [Learn]({{ '/learn/' | relative_url }}) has how-tos and thread and canvas size calculators.
+
 Can't find what you're looking for? See [support]({{ '/support/' | relative_url }}) or email [bodkin.support@gmail.com](mailto:bodkin.support@gmail.com).

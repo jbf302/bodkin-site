@@ -63,4 +63,6 @@ Tap ⋯ → **Progress &amp; Pace** for:
 - **Stitching from paper too?** *Stitch It for Real* in the ⋯ menu prints a symbol chart, with an optional progress tracker page: color in a box each time you finish a 10 × 10 block.
 - **Switch back any time.** Mode → *Stitch Here* returns to stitching on screen.
 
+New to charts? See [how to read a cross-stitch chart]({{ '/learn/how-to-read-a-cross-stitch-chart/' | relative_url }}).
+
 {% include guide-nav.html %}
