@@ -1,0 +1,25 @@
+---
+layout: page
+title: Learn
+permalink: /learn/
+description: Free how-tos and calculators for needlepoint and cross-stitch. How to read a chart, tent stitches compared, quarter and three-quarter stitches, and thread and canvas size calculators.
+---
+Plain-words how-tos for both crafts, and calculators for the math.
+
+## How-tos
+
+- [How to read a cross-stitch chart]({{ '/learn/how-to-read-a-cross-stitch-chart/' | relative_url }}): squares, symbols, the key, the grid and where to start.
+- [Basketweave, continental or half cross: which tent stitch?]({{ '/learn/tent-stitch-basketweave-continental-half-cross/' | relative_url }}): needlepoint's three ways to work a tent stitch, compared.
+- [Quarter and three-quarter stitches explained]({{ '/learn/quarter-and-three-quarter-stitches/' | relative_url }}): fractional stitches on the chart and on Aida.
+
+## Calculators
+
+- [Thread calculator]({{ '/tools/thread-calculator/' | relative_url }}): yards and skeins of wool, pearl cotton or floss for any stitch count.
+- [Canvas and Aida size calculator]({{ '/tools/canvas-size-calculator/' | relative_url }}): finished size, fabric to cut, needle and frame.
+
+## With Bodkin
+
+- [Learn needlepoint and cross-stitch on your iPhone or iPad]({{ '/learn-needlepoint/' | relative_url }})
+- [Turn a photo into a needlepoint canvas or cross-stitch pattern]({{ '/photo-to-needlepoint/' | relative_url }})
+- [Track a cross-stitch pattern square by square]({{ '/cross-stitch-pattern-tracker/' | relative_url }})
+- [The guide]({{ '/guide/' | relative_url }}): what every button in the app does.
