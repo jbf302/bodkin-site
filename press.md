@@ -34,7 +34,7 @@ Feel free to use these when writing about Bodkin. Contact: [bodkin.support@gmail
 
 ## Videos and social images
 
-<div class="kit pad">
+<div class="kit">
 <figure><a href="{{ '/assets/press/video/stitch-square-1080.mp4' | relative_url }}"><img src="{{ '/assets/video/stitch-poster.jpg' | relative_url }}" alt="Square video"></a><figcaption>Square video, 1080 × 1080 MP4</figcaption></figure>
 <figure><a href="{{ '/assets/press/video/stitch-vertical-1080x1920.mp4' | relative_url }}"><img src="{{ '/assets/video/stitch-poster.jpg' | relative_url }}" alt="Vertical video"></a><figcaption>Vertical video, 1080 × 1920 MP4</figcaption></figure>
 <figure><a href="{{ '/assets/press/video/stitch-square.gif' | relative_url }}"><img src="{{ '/assets/video/stitch-poster.jpg' | relative_url }}" alt="Animated GIF"></a><figcaption>Animated GIF</figcaption></figure>
