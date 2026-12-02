@@ -4,42 +4,44 @@ title: Quarter and Three-Quarter Stitches Explained
 permalink: /learn/quarter-and-three-quarter-stitches/
 description: What quarter, half and three-quarter stitches are in cross-stitch, how they look on a chart, how to work them on Aida, how two colors share a square, and why needlepoint doesn't use them.
 ---
-Cross-stitch builds a picture from little squares, which makes curves and diagonals look stepped. **Fractional stitches**, partial crosses that fill only part of a square, smooth those edges out. Charts use three of them.
+Because cross-stitch builds pictures out of little squares, curved edges—an apple, a petal, a cheeky smile—can start looking a bit pixelated. **Fractional stitches** (partial crosses that fill only part of a block) are how designers smooth those stair-steps into graceful curves. Charts use three of them.
 
 <figure class="diagram"><img src="{{ '/assets/img/learn/fractional-stitches.svg' | relative_url }}" alt="A full cross, half stitch, quarter stitch, three-quarter stitch and a square shared by two colors, each on an Aida block and as a chart shows it" loading="lazy"><figcaption>On Aida (top) and on the chart (below).</figcaption></figure>
 
 ## Half stitch
 
-One leg of a cross, corner to corner across the block, usually slanting `/`. Half stitches are used for shading, a lighter "background" effect, or for skies and water where you want the fabric to show through a little. Some charts draw them as a diagonal line in the square, others as a smaller version of the symbol with its own row in the key.
+Just one diagonal leg of a cross, corner to corner across the block (usually slanting `/`). Half stitches are wonderful for airy skies, soft shadows, or water where you want a hint of fabric to breathe through. Some charts draw them as a diagonal slash; others use a smaller symbol with its own row in the key.
 
 ## Quarter stitch
 
-One short leg from a **corner of the block to its center**. On a chart it's a small symbol tucked into one corner of the square. On its own it's tiny, so it's usually paired with a three-quarter stitch in another color, or used as a single highlight like the shine in an eye.
+One tiny leg running from a **corner of the block straight to its center**. On a chart it looks like a small symbol tucked into one corner. Because it's so small on its own, it's usually paired with a three-quarter stitch in another color—or dropped in solo for a tiny catchlight in an eye.
 
 ## Three-quarter stitch
 
-A **half stitch plus a quarter leg**. The long leg runs corner to corner, and the short leg comes in from one of the other corners to the center, filling half the square on one side of the diagonal. On a chart it's a **triangle**: half the square, cut on the diagonal, in the thread's color or with its symbol.
+A **half stitch plus a quarter leg**. The long leg runs corner to corner, and the short leg meets it in the middle from one of the other corners, neatly filling half the square. On a chart you'll see it as a **triangle** cutting the square on the diagonal.
 
-This is the stitch that rounds off curves: the edge of an apple, a cheek, a petal.
+This is the workhorse stitch that softens curves along cheeks, fruit, letters, and petals.
 
-## Two colors in one square
+## Two colors sharing one square
 
-A square split on the diagonal can hold two colors: a three-quarter stitch in one, and a quarter stitch in the other filling the remaining corner. Charts show it as two triangles in one square. Work the color that should look "on top" as the three-quarter stitch.
+When a diagonal edge splits two colors right down the middle of a square, charts show two triangles tucked together. Stitch the foreground color (the one that should feel "on top") as a **three-quarter stitch**, and fill the remaining corner with a **quarter stitch** in the second color.
 
-## How to work them on Aida
+## How to work them on Aida (and why linen fans love them)
 
-Aida has holes only at the corners of each block. The short legs go to the **center of the block, where there's no hole**, so the needle pierces the fabric there. A sharper needle, or a gentle push, helps on 16 and 18 count. Work the quarter leg into the center first, then the half stitch across it, so the long leg holds the short one down.
+Aida only has open holes at the four corners of each block, so the short leg has to pierce right into the **center of the block** where the weave crosses. On 16 or 18 count Aida, a slightly sharper needle—or a gentle wiggle with your tapestry needle—makes it much easier. Always work the short quarter leg into the center *first*, then lay the long half-stitch leg over it so the long leg anchors the short one neatly.
 
-Outlining a three-quarter stitch? Run the backstitch into the middle of the block, along the diagonal edge, the way the chart draws it.
+*(Bonus: on **evenweave or linen** stitched over two threads, there's already an open hole dead center in every square—one big reason stitchers reach for linen on fractional-heavy charts!)*
 
-## Why needlepoint has no quarter stitches
+Backstitching along a three-quarter stitch? Run the outline right across the diagonal edge, just as the chart draws it.
 
-Needlepoint canvas has no center to stitch into. Each square of the grid is a crossing of canvas threads, with holes only at the corners, and the tent stitch is already the half stitch. For finer detail, needlepointers move to a finer mesh, such as 18 holes per inch instead of 13.
+## Why needlepoint skips quarter stitches
 
-## Try them
+Needlepoint canvas has no fabric center to pierce—each stitch sits over a crossing of open mesh threads, and a tent stitch is already a half stitch. When needlepointers want finer curves and detail, they simply step up to a finer mesh (like 18 mesh instead of 13).
 
-In [Bodkin]({{ '/' | relative_url }}), the cross-stitch tool rail has **Quarter Stitch** (tap the corner it goes in) and **Three-Quarter Stitch** (tap the side of the square it fills), both free. Cross-Stitch 101 has a practice swatch for each, and the **Apple a Day** chart is rounded off with three-quarter stitches. Bodkin also reads ¼ and ¾ stitches from imported `.oxs` chart files.
+## Practice them without piercing Aida
 
-Next: [how to read a cross-stitch chart]({{ '/learn/how-to-read-a-cross-stitch-chart/' | relative_url }}).
+In [Bodkin]({{ '/' | relative_url }}), the cross-stitch tool rail includes both **Quarter Stitch** (tap the corner) and **Three-Quarter Stitch** (tap the side of the square it fills), free for everyone. Cross-Stitch 101 has a practice swatch for each, and the **Apple a Day** chart is a fun, low-stress way to try three-quarter stitches in action. Bodkin also imports ¼ and ¾ stitches straight from `.oxs` chart files.
+
+Next up: [how to read a cross-stitch chart]({{ '/learn/how-to-read-a-cross-stitch-chart/' | relative_url }}).
 
 {% include get-app.html %}

@@ -5,8 +5,8 @@ description: Bodkin is a needlepoint and cross-stitch app for iPhone and iPad. S
 ---
 <section class="hero">
   <div>
-    <h1>Needlepoint and cross-stitch, on your iPhone and iPad.</h1>
-    <p>Pick a thread and stitch one hole at a time with a fingertip or Apple Pencil. Plump wool on needlepoint canvas or little crosses on Aida, real thread colors, and a calm rhythm. No accounts, no tracking.</p>
+    <h1>Needlepoint and cross-stitch, right in your hands.</h1>
+    <p>Thread a needle and settle into a rhythm—plump wool over needlepoint canvas or neat little crosses on Aida, matched to real DMC, Appleton, and Persian shades. Stitch with a fingertip or Apple Pencil, track a real-life chart, or turn a photo into your next project. No accounts, no ads, no tracking.</p>
     {% if site.app_store_url %}<a class="badge" href="{{ site.app_store_url }}">Download on the App Store</a>{% else %}<span class="badge">Coming soon to the App Store</span>{% endif %}
   </div>
   <video src="{{ '/assets/video/stitch.mp4' | relative_url }}" poster="{{ '/assets/video/stitch-poster.jpg' | relative_url }}" autoplay loop muted playsinline aria-label="Stitching a whale canvas in Bodkin"></video>
@@ -29,16 +29,16 @@ description: Bodkin is a needlepoint and cross-stitch app for iPhone and iPad. S
 ## What you can do
 
 <div class="features">
-<div class="feature"><h3>Stitch your way</h3><p>Stitch with a fingertip on iPhone or iPad. On iPad, Apple Pencil takes over the stitching as soon as it touches the screen: hover shows the hole you're aiming for, and double-tap switches between needle and unpick.</p></div>
-<div class="feature"><h3>Start anywhere</h3><p>Pick a painted canvas or a cross-stitch chart, turn a photo or a picture of a chart into a pattern, import a PDF or .oxs chart file, or design your own on blank canvas or Aida.</p></div>
-<div class="feature"><h3>Real threads</h3><p>Photo colors are matched to real threads: Appleton or Persian wool or DMC for needlepoint, DMC floss for cross-stitch. Mark the skeins in My Stash and shopping lists ask only for what's missing.</p></div>
-<div class="feature"><h3>Stitches that feel hand-made</h3><p>Needlepoint's tent, cross, gobelin and French knot are free, and so are cross-stitch's full and half crosses, ¾ and ¼ stitches, backstitch and French knots. Beads are free in both crafts. In Hand-Stitched mode your pull sets each stitch's tension, and Even Tension keeps things neat while you get the feel of it.</p></div>
-<div class="feature"><h3>Design mode</h3><p>Paint a canvas or chart your own design square by square, with draw, erase, fill and pick, in a choice of brush sizes. Swap one thread for another, or merge two, everywhere at once.</p></div>
-<div class="feature"><h3>Track a real project</h3><p>Stitching a chart on real fabric or canvas? Mark squares off as you go, keep your place with a row guide, park your threads, and see your pace and a projected finish date.</p></div>
-<div class="feature"><h3>Stitch it for real</h3><p>Get a shopping list with real thread numbers and the canvas or Aida you need, plus a printable symbol chart.</p></div>
-<div class="feature"><h3>New to stitching?</h3><p>A two-minute practice lesson, plus Needlepoint 101 and Cross-Stitch 101, with a practice swatch for every stitch.</p></div>
-<div class="feature"><h3>Folds with you</h3><p>On iPhone Duo, stitch on either screen in any orientation. Half-fold it like a book and the controls sit on one side, your stitching on the other.</p></div>
-<div class="feature"><h3>Made for everyone</h3><p>VoiceOver can stitch along with you and tell you when a color is finished. Voice Control, Dynamic Type, Increase Contrast, Reduce Motion and Smart Invert are supported throughout.</p></div>
+<div class="feature"><h3>Stitch your way</h3><p>Stitch with a fingertip on iPhone or iPad, or pick up an Apple Pencil on iPad and it takes over the moment it touches the glass. Hover previews your next stitch, and double-tap swaps between stitching and frogging (unpicking).</p></div>
+<div class="feature"><h3>Start anywhere</h3><p>Grab a painted canvas or cross-stitch chart, turn a favorite photo or chart picture into a pattern, import a PDF or <code>.oxs</code> chart you bought, or start fresh on blank canvas or Aida.</p></div>
+<div class="feature"><h3>Real threads, not guesses</h3><p>Every color matches a thread you can actually buy: Appleton or Persian wool or DMC for needlepoint, DMC floss for cross-stitch. Check off the skeins in My Stash so shopping lists only ask for what you're missing.</p></div>
+<div class="feature"><h3>Stitches with real texture</h3><p>Needlepoint's tent, cross, gobelin and French knot are free, and so are cross-stitch's full and half crosses, ¾ and ¼ stitches, backstitch and French knots—plus beads in both crafts. Turn on Hand-Stitched mode and your pull sets each stitch's tension, or leave Even Tension on while you find your rhythm.</p></div>
+<div class="feature"><h3>Design mode</h3><p>Paint your own canvas or chart a design square by square with draw, erase, fill and pick in a range of brush sizes. Swap one shade for another—or merge two close ones—everywhere in a single tap.</p></div>
+<div class="feature"><h3>Track a real-life WIP</h3><p>Working on real fabric or canvas? Mark squares off as you stitch, hold your spot with a row guide, park your threads, and watch your pace and projected finish date update as you go.</p></div>
+<div class="feature"><h3>Stitch it for real</h3><p>Ready for real needle and thread? Get a complete shopping list with thread numbers, skein counts, and the canvas or Aida to cut—plus a printable symbol chart.</p></div>
+<div class="feature"><h3>Brand new to stitching?</h3><p>Start with a two-minute practice lesson, then dip into Needlepoint 101 and Cross-Stitch 101—each with a practice swatch for every stitch, and zero real-life knots to untangle.</p></div>
+<div class="feature"><h3>Folds with you</h3><p>On iPhone Duo, stitch on either screen in any orientation. Half-fold it like a book and your tools sit on one side while your canvas stays clear on the other.</p></div>
+<div class="feature"><h3>Made for everyone</h3><p>VoiceOver can stitch right alongside you and let you know when a color is finished. Voice Control, Dynamic Type, Increase Contrast, Reduce Motion and Smart Invert are supported throughout.</p></div>
 </div>
 
 ## Questions

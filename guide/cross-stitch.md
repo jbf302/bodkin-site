@@ -4,7 +4,7 @@ title: Cross-Stitch in Bodkin
 permalink: /guide/cross-stitch/
 description: How cross-stitch works in Bodkin. Stitch on 14, 16 or 18 count Aida with full crosses, half stitches, three-quarter and quarter stitches, French knots, beads, backstitch and specialty stitches.
 ---
-Bodkin does cross-stitch as a craft of its own, not as needlepoint with a different name. The stitching screen works the same way as needlepoint's ([stitching screen guide](../stitching-screen/)). This page covers what's different.
+Bodkin treats cross-stitch as a craft in its own right—not needlepoint wearing a costume. The stitching screen shares the same layout as needlepoint ([stitching screen guide](../stitching-screen/)), with cross-stitch's own fabric, symbols, and stitches. Here's what's different.
 
 ## Aida and charts
 

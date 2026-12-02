@@ -70,14 +70,14 @@ This is where you stitch. Here it's a needlepoint canvas on iPad. Cross-stitch l
 
 <ol class="keys">
 <li><strong>Design mode</strong> (the palette). Paint the canvas itself instead of stitching it (<a href="../design-mode/">Design mode guide</a>). A lock means it's part of Bodkin Pro for this design: it's free on your own photo and blank projects.</li>
-<li><strong>Needle.</strong> Tap a hole to make a stitch, or drag to stitch a row.</li>
-<li><strong>Unpick</strong> (the scissors). Takes stitches out. Double-tap or squeeze an Apple Pencil to switch between Needle and Unpick.</li>
-<li><strong>Basketweave Fill.</strong> Tap an area to fill it in the current thread, in diagonal rows from the upper right, the way basketweave is really worked.</li>
-<li><strong>Match Thread</strong> (the eyedropper). Tap a stitch or a painted spot to pick up its thread.</li>
-<li><strong>Hand-Stitched.</strong> A switch, not a stitch. When it's on, the needle goes hole to hole, so slant matters, and how you press or flick sets each stitch's tension. A short lesson explains it the first time.</li>
-<li><strong>Tent.</strong> The basic diagonal stitch.</li>
+<li><strong>Needle.</strong> Tap a square to place a stitch, or drag to stitch a row.</li>
+<li><strong>Unpick</strong> (the scissors). Frogs (unpicks) stitches cleanly—no tangled thread! Double-tap or squeeze an Apple Pencil to flip between Needle and Unpick.</li>
+<li><strong>Basketweave Fill.</strong> Tap an area to fill it in your active thread, worked in diagonal rows from the upper right—just like real basketweave.</li>
+<li><strong>Match Thread</strong> (the eyedropper). Tap any stitch or painted square to load its thread onto your needle.</li>
+<li><strong>Hand-Stitched.</strong> A mode toggle, not a stitch. Turn it on and the needle travels intersection to intersection, so your slant matters and your press or flick sets each stitch's tension. A quick lesson walks you through it the first time.</li>
+<li><strong>Tent.</strong> Needlepoint's foundational diagonal stitch over one intersection.</li>
 <li><strong>Cross.</strong></li>
-<li><strong>Gobelin.</strong> An upright stitch.</li>
+<li><strong>Gobelin.</strong> A straight upright stitch over two canvas threads.</li>
 <li><strong>French Knot.</strong></li>
 <li><strong>Bead.</strong> A seed bead on a half stitch.</li>
 <li><strong>Backstitch.</strong> Straight outline and lettering stitches, hole to hole, laid on top of the work.</li>

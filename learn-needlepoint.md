@@ -4,7 +4,7 @@ title: Learn Needlepoint and Cross-Stitch on Your iPhone or iPad
 permalink: /learn-needlepoint/
 description: Learn needlepoint and cross-stitch with Bodkin. A two-minute practice lesson, Needlepoint 101 and Cross-Stitch 101, a practice swatch for every stitch, then a real project with a shopping list and printed chart.
 ---
-<p class="lede">Always wanted to try needlepoint or cross-stitch? Bodkin lets you learn the stitches on your iPhone or iPad, with nothing to buy and nothing to unpick for real, then helps you start your first real piece.</p>
+<p class="lede">Always wanted to try needlepoint or cross-stitch, without spending a small fortune at the needlework shop first? Bodkin lets you learn the real stitches on your iPhone or iPad—nothing to buy, no tangles to fight, and no frogging—then sets you up for your first real piece.</p>
 
 {% include get-app.html %}
 
@@ -14,28 +14,28 @@ description: Learn needlepoint and cross-stitch with Bodkin. A two-minute practi
 
 ## Start with a two-minute lesson
 
-The first time you open Bodkin, the **Practice Hoop** walks you through stitching a tiny sun. Coach cards move on as you do each thing: stitch, move around, change thread, undo, fill and finish.
+The first time you open Bodkin, the **Practice Hoop** walks you through stitching a cheerful little sun. Quick coach cards move along at your pace as you place stitches, pan around, switch threads, undo, fill an area, and finish.
 
 ## Then the 101s
 
-**Needlepoint 101** and **Cross-Stitch 101** explain the real craft in plain words: what mesh and Aida count mean, how to read a chart, tent stitch, basketweave and continental, the golden rule of crosses, how long to cut your thread, and what to do with a finished piece.
+**Needlepoint 101** and **Cross-Stitch 101** demystify the craft in plain, friendly language: what mesh and Aida count actually mean, how to read a chart, basketweave vs. continental, the golden rule of crosses (all top legs slanting the same way!), how long to cut your thread, and how to finish your work so it lasts.
 
 </div>
 </div>
 
-## Try every stitch
+## Try every stitch on a practice swatch
 
-Each stitch has a **practice swatch** to try it on, from tent and cross to French knots, beads, ¾ and ¼ stitches, and decorative stitches like Bargello, Scotch, Rhodes and Milanese. Swatches aren't saved, so practice as much as you like.
+Every stitch comes with its own **practice swatch**, from tent and cross to French knots, beads, ¾ and ¼ stitches, and decorative needlepoint stitches like Bargello, Scotch, Rhodes and Milanese. Swatches aren't saved, so experiment freely without worrying about "ruining" a project.
 
-Turn on **Hand-Stitched** and the needle goes hole to hole the way it does on real canvas: the slant matters, and how you press or flick sets each stitch's tension. A short lesson shows you how.
+Flip on **Hand-Stitched** mode and the needle moves across intersections the way it does on real canvas: the slant matters, and how you press or flick sets each stitch's tension. A quick lesson shows you the feel of it.
 
-## Stitch something
+## Stitch a whole design
 
-Pick a painted canvas or a chart and stitch it with a fingertip or Apple Pencil, in wool or floss that looks like the real thing. **Stay in the Lines** keeps your stitches where the design says, and **Spotlight** shows where your current color goes.
+Pick a painted canvas or cross-stitch chart and settle in. **Stay in the Lines** keeps your stitches inside the right color area while you're learning, and **Spotlight** highlights every square that belongs to the thread on your needle.
 
-## Then stitch it for real
+## Ready for real needle and thread?
 
-When you're ready for real thread, **Stitch It for Real** gives you a shopping list (canvas or Aida, the right needle, and how many skeins of each color) and a printable chart. Stitching a pattern from a shop? Bodkin can [track it square by square]({{ '/cross-stitch-pattern-tracker/' | relative_url }}).
+When you're ready to hold real canvas or Aida in your lap, **Stitch It for Real** builds your shopping list (fabric cut with a margin, the right tapestry needle, stretcher bars or hoop, and how many skeins of each color) along with a printable chart. Already bought a pattern from a designer? Bodkin can [track it square by square]({{ '/cross-stitch-pattern-tracker/' | relative_url }}) while you stitch.
 
 ## Good first reads
 
@@ -43,6 +43,6 @@ When you're ready for real thread, **Stitch It for Real** gives you a shopping l
 - [Basketweave, continental or half cross: which tent stitch?]({{ '/learn/tent-stitch-basketweave-continental-half-cross/' | relative_url }})
 - [What size will it be? Mesh and Aida count]({{ '/tools/canvas-size-calculator/' | relative_url }})
 
-The app, its designs and the basic stitches of both crafts are free.
+The app, its built-in designs, and the core stitches of both crafts are all free.
 
 {% include get-app.html %}

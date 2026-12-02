@@ -4,7 +4,7 @@ title: Learn
 permalink: /learn/
 description: Free how-tos and calculators for needlepoint and cross-stitch. How to read a chart, tent stitches compared, quarter and three-quarter stitches, and thread and canvas size calculators.
 ---
-Plain-words how-tos for both crafts, and calculators for the math.
+Friendly, no-jargon guides for needlepoint and cross-stitch, plus calculators to take the guesswork out of sizing and thread math.
 
 ## How-tos
 

@@ -4,7 +4,7 @@ title: Needlepoint Canvas and Cross-Stitch Aida Size Calculator
 permalink: /tools/canvas-size-calculator/
 description: How big will your design be? Enter its stitch count to get the finished size in inches and centimetres on every common mesh and Aida count, the canvas or fabric to cut, the needle size and the hoop or stretcher bars.
 ---
-Charts give their size in **stitches**. How big that is in inches depends on your canvas mesh or Aida count: the number of stitches per inch. Enter the stitch count and pick your fabric.
+Patterns give their size in **stitches**, which doesn't tell you whether you're making a coaster or a pillow until you pick your fabric. Enter your stitch count and choose your mesh or Aida count to see the finished size, how much fabric to cut, and what needle and frame to grab.
 
 <form class="calc" id="size-calc" onsubmit="return false">
 <div class="row">
@@ -17,21 +17,21 @@ Charts give their size in **stitches**. How big that is in inches depends on you
 </div>
 <output id="s-out" for="s-craft s-mesh s-across s-down" aria-live="polite"></output>
 <table class="ref" id="s-table"></table>
-<p class="note">The cut size adds 2 inches of bare canvas or Aida on every side, for blocking, framing or finishing, rounded up to the whole inch.</p>
+<p class="note">The cut size adds 2 inches of bare canvas or Aida on every side for blocking, framing, or finishing, rounded up to the whole inch.</p>
 </form>
 <noscript><p>The calculator needs JavaScript. The rule is simple: stitches ÷ count = inches.</p></noscript>
 
 ## The rule
 
-**Stitches ÷ mesh (or Aida count) = inches.** 112 stitches on 14 count Aida is 8 inches; the same chart on 18 count is just over 6. Then add a margin: 2 inches on every side is a safe minimum, 3 if it's going to a framer.
+**Stitches ÷ mesh (or Aida count) = inches.** A 112-stitch-wide chart finishes at 8 inches on 14 count Aida, or just over 6 inches on 18 count. Then add your margin: 2 inches on all four sides is a safe minimum, and 3 inches makes your framer's life much happier.
 
-To make a design bigger or smaller without changing the chart, change the count. Coarser canvas (10 or 12 mesh) stitches up larger and faster; finer (18 mesh, or 16 and 18 count Aida) gives a smaller piece with more detail.
+Want to scale a design up or down without redrawing a single stitch? Just switch fabric counts. Coarser canvas (10 or 12 mesh) works up bigger and faster; finer counts (18 mesh, or 16 and 18 count Aida) shrink the footprint and sharpen the detail.
 
-New to the terms? See [what mesh and Aida count mean]({{ '/learn/what-is-mesh-and-aida-count/' | relative_url }}).
+New to the lingo? Read [what mesh and Aida count mean]({{ '/learn/what-is-mesh-and-aida-count/' | relative_url }}).
 
 ## Needle sizes
 
-Tapestry needles have a blunt tip that slips between threads. The higher the number, the finer the needle.
+Tapestry needles have a blunt tip that glides between threads instead of splitting them. Higher number = finer needle.
 
 <table class="ref">
 <tr><th>Needlepoint</th><th>Needle</th><th>Cross-stitch</th><th>Needle</th></tr>
@@ -41,18 +41,24 @@ Tapestry needles have a blunt tip that slips between threads. The higher the num
 <tr><td></td><td></td><td>20 count and finer</td><td>28</td></tr>
 </table>
 
-## Frames
+## Frames &amp; hoops
 
-- **Needlepoint canvas** goes on **stretcher bars**: one pair the width of your cut canvas and one pair its height, tacked all round. It keeps the canvas square while you work.
-- **Aida** goes in an **embroidery hoop** a couple of inches bigger than the design. Hand hoops stop at about 12 inches; for bigger pieces, move a smaller hoop as you work, or use a Q-Snap or scroll frame.
+- **Needlepoint canvas** belongs on **stretcher bars**: one pair matching your cut canvas width and one matching its height, tacked all around with brass tacks. They keep the canvas drum-tight and save you hours of blocking later (avoid hoops on needlepoint canvas, which can crease the stiff sizing).
+- **Aida** goes in an **embroidery hoop** a couple of inches wider than your design. Hand hoops top out around 12 inches; for larger pieces, move an 8–10 inch hoop as you stitch, or switch to a Q-Snap or scroll frame.
 
-## Which thread?
+## Which thread fits your mesh?
 
-On 10 and 12 mesh, **Appleton tapestry wool** (one strand) covers well. On 13 to 18 mesh, **Appleton crewel wool** in 2 to 4 strands, or **Persian wool**. Finer than 18, **DMC pearl cotton #5**. Cross-stitch is usually **DMC floss**, 2 strands on 14 count. The [thread calculator]({{ '/tools/thread-calculator/' | relative_url }}) works out how much.
+- **10 and 12 mesh:** Appleton tapestry wool (1 strand) covers comfortably, or Persian wool (3 plies).
+- **13 and 14 mesh:** Appleton crewel wool (3 strands), Persian wool (2–3 plies), Appleton tapestry wool (1 strand), or **DMC pearl cotton #3** (1 strand).
+- **18 mesh:** Appleton crewel wool (2 strands), Persian wool (1–2 plies), **DMC pearl cotton #5** (1 strand), silk, or 4–6 strands of DMC floss.
+- **Finer than 18 mesh** (like 24 mesh congress cloth): **DMC pearl cotton #8 or #12**, or 2–3 strands of floss.
+- **Cross-stitch:** DMC stranded floss—usually 2 strands on 14 to 18 count Aida.
 
-## Do it in the app
+Ready to figure out how many skeins? Try the [thread calculator]({{ '/tools/thread-calculator/' | relative_url }}).
 
-In [Bodkin]({{ '/' | relative_url }}), pick a mesh or Aida count for any design or [photo]({{ '/photo-to-needlepoint/' | relative_url }}) and the finished size updates as you go. **Stitch It for Real** gives you the canvas or Aida to cut, the needle, the stretcher bars or hoop, and every thread.
+## Or skip the math in Bodkin
+
+In [Bodkin]({{ '/' | relative_url }}), change the mesh or Aida count on any design or [photo]({{ '/photo-to-needlepoint/' | relative_url }}) and watch the finished size update live. **Stitch It for Real** gives you the exact cut size, tapestry needle, stretcher bars or hoop, and every thread to buy.
 
 {% include get-app.html %}
 

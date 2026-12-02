@@ -4,9 +4,9 @@ title: Free Cross-Stitch and Needlepoint Patterns
 permalink: /free-patterns/
 description: Free printable cross-stitch and needlepoint patterns, from a strawberry and a heart to a gingerbread man and a snowman. PDF charts with a symbol key, DMC thread numbers and stitch counts.
 ---
-<p class="lede">Small, cheerful designs to stitch this weekend. Each is a free PDF: a color preview, a key with DMC thread numbers and stitch counts, and a symbol chart with a 10 × 10 grid and center arrows.</p>
+<p class="lede">Small, cheerful designs you can actually finish in a weekend. Each free PDF comes with a color preview, a thread key with DMC numbers and stitch counts, and a crisp symbol chart with a 10 × 10 grid and center arrows.</p>
 
-Every pattern works for both crafts. Stitch each square as a **full cross on Aida** for cross-stitch, or as a **tent stitch on canvas** for needlepoint.
+Every design pulls double duty: work each square as a **full cross on Aida** for cross-stitch, or a **tent stitch on mono canvas** for needlepoint.
 
 <div class="patterns">
 {% for p in site.data.patterns %}
@@ -19,15 +19,15 @@ Every pattern works for both crafts. Stitch each square as a **full cross on Aid
 
 ## What you'll need
 
-- **Cross-stitch:** a piece of 14 count Aida 4 inches bigger than the design each way, a size 24 tapestry needle, a hoop, and one skein of DMC stranded floss in each color on the key. Stitch with 2 strands.
-- **Needlepoint:** 13 mesh canvas with the same 2 inch margin all round, a size 20 tapestry needle, stretcher bars, and wool or pearl cotton. The key lists stitches per color, so the [thread calculator]({{ '/tools/thread-calculator/' | relative_url }}) can tell you how many skeins.
+- **Cross-stitch:** 14 count Aida with a 2-inch margin on all four sides (so 4 inches bigger than the design in both width and height), a size 24 tapestry needle, a hoop, and one skein of DMC stranded floss for each color on the key. Stitch with 2 strands.
+- **Needlepoint:** 13 mesh mono canvas with that same 2-inch margin all around, a size 20 tapestry needle, stretcher bars, and wool or #3 pearl cotton. Every key lists exact stitch counts per color, so the [thread calculator]({{ '/tools/thread-calculator/' | relative_url }}) can tell you how many skeins to grab.
 
-The [size calculator]({{ '/tools/canvas-size-calculator/' | relative_url }}) works out the size on other counts. New to charts? Read [how to read a cross-stitch chart]({{ '/learn/how-to-read-a-cross-stitch-chart/' | relative_url }}).
+Want to stitch one bigger or smaller? The [size calculator]({{ '/tools/canvas-size-calculator/' | relative_url }}) shows the finished size on every common count. First time reading a chart? Start with [how to read a cross-stitch chart]({{ '/learn/how-to-read-a-cross-stitch-chart/' | relative_url }}).
 
 ## Try it on screen first
 
-All of these are in [Bodkin]({{ '/' | relative_url }}), free, with plenty more. Stitch one on your iPhone or iPad to see how it goes, then use **Stitch It for Real** for a shopping list in the wool or floss you choose. With **Mode → Track My Stitching** you can mark off the squares as you stitch the real thing.
+Every pattern here is built right into [Bodkin]({{ '/' | relative_url }}) for free, alongside plenty more. Test-stitch one on your iPhone or iPad, then tap **Stitch It for Real** for a shopping list in your favorite wool or floss—or switch to **Mode → Track My Stitching** to check off squares as you stitch the real thing.
 
-The patterns are free for personal use. Stitch them, give them as gifts, share the link. Please don't sell the charts or post the PDFs elsewhere.
+These patterns are free for personal use: stitch them, gift them, share the link. Just please don't sell the charts or repost the PDFs elsewhere.
 
 {% include get-app.html %}

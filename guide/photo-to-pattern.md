@@ -15,7 +15,7 @@ Bodkin turns a photo into a design you can stitch, with every color matched to a
 3. Adjust the pattern. You see the result as you go:
    - **Size:** how many stitches across, with the finished size on your mesh or Aida count.
    - **Thread colors:** how many threads to use.
-   - **Tidy up:** folds stray single stitches into the color around them, for fewer thread changes. The count of single stitches left is shown.
+   - **Tidy up:** clears out confetti (stray single stitches) by folding them into neighboring colors, saving you from starting a whole thread for one stitch. You'll see the count of single stitches drop as you adjust it.
    - **Remove background:** take the background out, then leave it unstitched or fill it with one color, matched to the photo or one you choose.
    - **Crop**, or pick a **Different Photo**.
    - **Touch and hold a color** to merge it into another.

@@ -4,7 +4,7 @@ title: Track a Real Project
 permalink: /guide/tracking/
 description: Use Bodkin to track a cross-stitch or needlepoint chart you're stitching on real fabric. Mark squares done, keep your place with a row guide, park threads, and see your pace and finish date.
 ---
-Stitching a chart on real Aida or canvas? Bodkin can be your chart: mark squares off as you stitch them, and it keeps your place and your pace. It works on any project with a design: the ready-made canvases and charts, a photo you turned into a pattern, a chart you [imported](../import-a-chart/), or your own design once you've painted or charted it.
+Working on a real-life project on Aida or canvas? Let Bodkin be your digital working copy: tap off squares as you stitch, hold your spot with a row guide, and watch your finish date creep closer. It works with any design—built-in charts and canvases, patterns made from photos, [imported PDFs or .oxs files](../import-a-chart/), or your own designs.
 
 ## Start tracking
 
