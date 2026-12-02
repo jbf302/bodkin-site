@@ -6,6 +6,17 @@ description: A beginner's guide to reading a cross-stitch chart. Squares and sym
 ---
 A cross-stitch chart looks like graph paper full of symbols. Once you know what each part means, it's simple: **each square on the chart is one stitch on your fabric.**
 
+<figure class="diagram"><img src="{{ '/assets/img/learn/chart-anatomy.svg' | relative_url }}" alt="A small cross-stitch chart of an apple, with its key, numbered to match the list below" loading="lazy"><figcaption>An apple, charted.</figcaption></figure>
+
+<ol class="keys">
+<li>Each square is one cross stitch, in the thread its symbol stands for in the key.</li>
+<li>A bold line every 10 squares, with the count along the edge.</li>
+<li>Arrows on two edges mark the center row and column.</li>
+<li>A triangle is a three-quarter stitch, here rounding off the apple.</li>
+<li>A solid line is backstitch, worked last.</li>
+<li>A dot on a grid corner is a French knot.</li>
+</ol>
+
 ## Squares and symbols
 
 Every square on the chart stands for one block of Aida, the woven fabric most cross-stitch is worked on. A square with a symbol (or a color, or both) gets a full cross stitch in that thread. An empty square is left unstitched, so the fabric shows through as part of the design.
