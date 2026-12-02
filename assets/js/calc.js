@@ -15,7 +15,7 @@
   var THREADS = {
     tapestry: { name: 'Appleton tapestry wool', unit: 'skein', yardsPerSkein: 10.9, strands: function () { return 1; } },
     crewel: { name: 'Appleton crewel wool', unit: 'skein', yardsPerSkein: 27.3, strands: function (m) { return m <= 10 ? 4 : m <= 14 ? 3 : 2; } },
-    persian: { name: 'Persian wool (Paternayan)', unit: '8 yd card', yardsPerSkein: 8, strands: function (m) { return m <= 10 ? 3 : m <= 14 ? 2 : 1; } },
+    persian: { name: 'Persian wool (Paternayan numbers)', unit: '8 yd card', yardsPerSkein: 8 * 3, strands: function (m) { return m <= 10 ? 3 : m <= 14 ? 2 : 1; } },
     pearl3: { name: 'DMC pearl cotton #3', unit: 'skein', yardsPerSkein: 16.4, strands: function (m) { return m <= 10 ? 2 : 1; } },
     pearl5: { name: 'DMC pearl cotton #5', unit: 'skein', yardsPerSkein: 27.3, strands: function () { return 1; } },
     floss: { name: 'DMC stranded floss', unit: 'skein', yardsPerSkein: 8.7 * 6, strands: function (m, craft) {

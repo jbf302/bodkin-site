@@ -8,6 +8,9 @@ assert.deepStrictEqual([r.yards, r.strands, r.skeins], [10, 3, 2]);
 // Cross-stitch: 500 crosses on 14 count, 2 strands floss: 500*2*0.5/80*1.15 = 7.19 -> 7.5 yd -> ceil(15/52.2) = 1.
 r = c.thread({ craft: 'cross', mesh: 14, thread: 'floss', stitch: 'cross', stitches: 500 });
 assert.deepStrictEqual([r.yards, r.strands, r.skeins], [7.5, 2, 1]);
+// Persian wool is 3-ply: an 8 yd card holds 24 yd of single plies. 1000 tent on 13 mesh at 2 strands -> 10 yd -> ceil(20/24) = 1 card.
+r = c.thread({ craft: 'needlepoint', mesh: 13, thread: 'persian', stitch: 'tent', stitches: 1000 });
+assert.deepStrictEqual([r.yards, r.strands, r.skeins], [10, 2, 1]);
 // Typed strands override the default.
 assert.strictEqual(c.thread({ craft: 'needlepoint', mesh: 13, thread: 'crewel', stitch: 'tent', stitches: 1000, strands: 2 }).strands, 2);
 assert.strictEqual(c.thread({ craft: 'needlepoint', mesh: 13, thread: 'crewel', stitch: 'tent', stitches: 0 }).skeins, 0);
