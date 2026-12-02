@@ -60,3 +60,4 @@ table.ref th{background:var(--cream)}
 .calc output{display:block;margin-top:1.2rem;font-size:1.1rem;background:#fff;border-radius:10px;padding:.9rem 1rem}
 .calc output strong{font-size:1.4rem}
 .calc .note{font-size:.88rem;color:var(--muted);margin-top:.6rem}
+.diagram{margin:1.2rem 0 1.6rem}.diagram img{width:100%;height:auto;display:block;border:1px solid #eee5d3;border-radius:12px;background:#fff}.diagram figcaption{font-size:.88rem;color:var(--muted);margin-top:.4rem}

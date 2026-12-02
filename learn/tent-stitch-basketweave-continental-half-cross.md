@@ -8,6 +8,8 @@ Almost every needlepoint canvas is worked mostly in **tent stitch**: a small dia
 
 There are three ways to work it.
 
+<figure class="diagram"><img src="{{ '/assets/img/learn/tent-backs.svg' | relative_url }}" alt="The back of the canvas for each tent stitch: a woven grid for basketweave, long slants for continental, short upright stitches for half cross" loading="lazy"><figcaption>From the back: each method leaves its own pattern.</figcaption></figure>
+
 <table class="ref">
 <tr><th></th><th>Basketweave</th><th>Continental</th><th>Half cross</th></tr>
 <tr><th>Worked in</th><td>Diagonal rows, alternating up and down</td><td>Horizontal (or vertical) rows</td><td>Horizontal rows</td></tr>
@@ -23,6 +25,8 @@ There are three ways to work it.
 Basketweave is worked in diagonal rows, starting at the upper right corner of an area and going back and forth: one row down, the next row up. On the back, the stitches lie at right angles to each other and look woven, like a basket, which gives the stitch its name.
 
 That weave is the point: it pads the back, makes a hard-wearing piece (good for pillows, belts and anything handled), and pulls the canvas evenly in both directions, so it stays square. Most needlepointers use it for every area bigger than a few stitches.
+
+<figure class="diagram"><img src="{{ '/assets/img/learn/basketweave-order.svg' | relative_url }}" alt="Basketweave worked from the upper right corner: stitches numbered 1 to 15 in diagonal rows, alternately worked down and up" loading="lazy"><figcaption>The first fifteen stitches of a basketweave area.</figcaption></figure>
 
 **The rule for which way to go:** look at the canvas thread on top where your next row will run. If the **vertical** thread is on top, work the row **down** ("down the pole"). If the **horizontal** thread is on top, work it **up** ("up the stairs"). Following the weave of the canvas this way keeps the rows from lining up into visible ridges.
 
