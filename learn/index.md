@@ -12,6 +12,14 @@ Plain-words how-tos for both crafts, and calculators for the math.
 - [Basketweave, continental or half cross: which tent stitch?]({{ '/learn/tent-stitch-basketweave-continental-half-cross/' | relative_url }}): needlepoint's three ways to work a tent stitch, compared.
 - [Quarter and three-quarter stitches explained]({{ '/learn/quarter-and-three-quarter-stitches/' | relative_url }}): fractional stitches on the chart and on Aida.
 
+## Quick answers
+
+- [How many strands of floss for cross-stitch?]({{ '/learn/how-many-strands-of-floss-for-cross-stitch/' | relative_url }})
+- [What do mesh and Aida count mean?]({{ '/learn/what-is-mesh-and-aida-count/' | relative_url }})
+- [How to start and end a thread without a knot]({{ '/learn/how-to-start-and-end-a-thread/' | relative_url }})
+- [How to block needlepoint]({{ '/learn/how-to-block-needlepoint/' | relative_url }})
+- [How to wash and press finished cross-stitch]({{ '/learn/how-to-wash-and-press-cross-stitch/' | relative_url }})
+
 ## Calculators
 
 - [Thread calculator]({{ '/tools/thread-calculator/' | relative_url }}): yards and skeins of wool, pearl cotton or floss for any stitch count.

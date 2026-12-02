@@ -67,7 +67,7 @@ A full cross uses about twice the thread of a half stitch.
 <tr><td>DMC stranded floss</td><td>12</td><td>8</td><td>6</td></tr>
 </table>
 
-For cross-stitch in DMC floss: **3 strands** on 11 count, **2 strands** on 14 to 18 count (and 20), **1 strand** on finer evenweave or linen counts. Backstitch is usually one strand.
+For cross-stitch in DMC floss: **3 strands** on 11 count, **2 strands** on 14 to 18 count (and 20), **1 strand** on finer evenweave or linen counts. Backstitch is usually one strand. More in [how many strands of floss]({{ '/learn/how-many-strands-of-floss-for-cross-stitch/' | relative_url }}).
 
 ## Or let the app count
 
