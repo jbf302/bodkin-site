@@ -208,8 +208,8 @@ def fractionals():
         ('Full cross', [(LL, UR, F), (LR, UL, F)], [((0, 0), (1, 0), (1, 1), (0, 1), F)], 'Two legs, hole to hole'),
         ('Half stitch', [(LL, UR, F)], 'half', 'One leg, corner to corner'),
         ('Quarter stitch', [(LL, C, F)], 'quarter', 'Corner to the center'),
-        ('Three-quarter', [(LL, UR, F), (UL, C, F)], [((0, 0), (1, 0), (0, 1), F)], 'Half stitch + quarter leg'),
-        ('Two colors', [(LL, UR, F), (UL, C, F), (LR, C, A)], [((0, 0), (1, 0), (0, 1), F), ((1, 0), (1, 1), (0, 1), A)], '¾ in one, ¼ in the other'),
+        ('Three-quarter', [(UL, C, F), (LL, UR, F)], [((0, 0), (1, 0), (0, 1), F)], 'Half stitch + quarter leg'),
+        ('Two colors', [(UL, C, F), (LR, C, A), (LL, UR, F)], [((0, 0), (1, 0), (0, 1), F), ((1, 0), (1, 1), (0, 1), A)], '¾ in one, ¼ in the other'),
     ]
     for i, (title, legs, chart, note) in enumerate(panels):
         ox, oy = 20 + i * pw + (pw - S) / 2 - 10, top + 12

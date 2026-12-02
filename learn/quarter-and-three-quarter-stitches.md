@@ -28,7 +28,7 @@ A square split on the diagonal can hold two colors: a three-quarter stitch in on
 
 ## How to work them on Aida
 
-Aida has holes only at the corners of each block. The short legs go to the **center of the block, where there's no hole**, so the needle pierces the fabric there. A sharper needle, or a gentle push, helps on 16 and 18 count. Work the long leg first, then the short leg over it into the center, so it lies on top the way the top leg of a full cross does.
+Aida has holes only at the corners of each block. The short legs go to the **center of the block, where there's no hole**, so the needle pierces the fabric there. A sharper needle, or a gentle push, helps on 16 and 18 count. Work the quarter leg into the center first, then the half stitch across it, so the long leg holds the short one down.
 
 Outlining a three-quarter stitch? Run the backstitch into the middle of the block, along the diagonal edge, the way the chart draws it.
 
