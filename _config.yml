@@ -1,4 +1,6 @@
 title: Bodkin
+# Pins canonical links and sitemap to https; GitHub Pages otherwise derives http while HTTPS isn't enforced.
+url: https://bodkinapp.com
 theme: minima
 description: Bodkin is a needlepoint and cross-stitch app for iPhone and iPad.
 app_store_url: https://apps.apple.com/us/app/bodkin-stitch-studio/id6822120660
