@@ -12,21 +12,21 @@ Open the project, tap the sliders button at the top, and choose **Mode → Track
 
 In tracking, a marked square shows as a check in its chart color, like a highlighter on a paper chart. Nothing is stitched on screen.
 
-<div class="shot">
-<img src="{{ '/assets/img/guide/tracking.jpg' | relative_url }}" alt="A lighthouse chart being tracked: finished squares checked off, a row guide across the chart, and the tracking tools on the left" loading="lazy">
+<div class="shot portrait">
+<img src="{{ '/assets/img/guide/tracking.jpg' | relative_url }}" alt="A lighthouse chart being tracked on iPad: finished squares checked off, a row guide across the chart, and the tracking tools on the left" loading="lazy">
 </div>
 
 ## The tracking tools
 
 <div class="shot rail">
 <img src="{{ '/assets/img/guide/rail-track.jpg' | relative_url }}" alt="The tool rail while tracking" loading="lazy">
-<span class="n" style="left:72%;top:8.6%">1</span>
-<span class="n" style="left:72%;top:22.5%">2</span>
-<span class="n" style="left:72%;top:36.1%">3</span>
-<span class="n" style="left:72%;top:49.7%">4</span>
-<span class="n" style="left:72%;top:63.4%">5</span>
-<span class="n" style="left:72%;top:77.2%">6</span>
-<span class="n" style="left:72%;top:90.8%">7</span>
+<span class="n" style="left:80%;top:9.9%">1</span>
+<span class="n" style="left:80%;top:23.4%">2</span>
+<span class="n" style="left:80%;top:36.9%">3</span>
+<span class="n" style="left:80%;top:50.3%">4</span>
+<span class="n" style="left:80%;top:63.8%">5</span>
+<span class="n" style="left:80%;top:77.3%">6</span>
+<span class="n" style="left:80%;top:90.8%">7</span>
 </div>
 
 <ol class="keys">
@@ -47,11 +47,15 @@ The thread rail shows how many squares of each color are left. Tap a skein to pi
 
 ## Progress &amp; Pace
 
+<div class="shot sheet">
+<img src="{{ '/assets/img/guide/pace.jpg' | relative_url }}" alt="Progress and Pace: 426 of 1,015 squares, today 35, best day 54, 11 days stitched, 30.4 a day, finishing December 22" loading="lazy">
+</div>
+
 Tap ⋯ → **Progress &amp; Pace** for:
 
 - squares done and squares to go,
-- your **pace**: squares finished per day, counting rest days, since your first marked square,
-- a projected **finish** date, once you've marked a few squares,
+- your **pace**: today, your best day, days stitched, and your average a day (squares finished per day, counting rest days, since your first marked square),
+- a projected **finish** date at this pace, once you've marked a few squares,
 - what's left in each color.
 
 ## Tips

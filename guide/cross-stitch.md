@@ -15,21 +15,54 @@ A cross-stitch project is a chart on Aida, in 14, 16 or 18 count. Each square of
 
 Threads are DMC floss, and the thread rail's skeins carry each color's chart symbol.
 
-## The stitches on the rail
+## The tool rail
 
-From the top, after the tools:
+<div class="shot rail">
+<img src="{{ '/assets/img/guide/rail-cross.jpg' | relative_url }}" alt="The tool rail on a cross-stitch chart" loading="lazy">
+<span class="n" style="left:80%;top:4.4%">1</span>
+<span class="n" style="left:80%;top:11.4%">2</span>
+<span class="n" style="left:80%;top:17.4%">3</span>
+<span class="n" style="left:80%;top:23.4%">4</span>
+<span class="n" style="left:80%;top:29.4%">5</span>
+<span class="n" style="left:80%;top:36.2%">6</span>
+<span class="n" style="left:80%;top:43.5%">7</span>
+<span class="n" style="left:80%;top:49.5%">8</span>
+<span class="n" style="left:80%;top:55.5%">9</span>
+<span class="n" style="left:80%;top:61.5%">10</span>
+<span class="n" style="left:80%;top:67.5%">11</span>
+<span class="n" style="left:80%;top:73.5%">12</span>
+<span class="n" style="left:80%;top:79.5%">13</span>
+<span class="n" style="left:80%;top:85.5%">14</span>
+<span class="n" style="left:80%;top:93.2%">15</span>
+</div>
 
-- **Cross.** A full cross: a / leg, then a \ leg over it.
-- **Half Stitch.** One leg of a cross, / across the block.
-- **Quarter Stitch.** One short leg, corner to center. Tap the corner it goes in.
-- **Three-Quarter Stitch.** A half stitch plus a quarter leg. Tap the side of the square it fills.
-- **French Knot** and **Bead.**
-- **Backstitch.** Outlines on top, hole to hole.
-- **Specialty Stitches** (the four squares): Double Cross, Algerian Eye, Rhodes, Long-Arm Cross and Upright Cross, in the Stitch Pack.
+<ol class="keys">
+<li><strong>Design mode</strong> (the palette).</li>
+<li><strong>Needle.</strong></li>
+<li><strong>Unpick</strong> (the scissors).</li>
+<li><strong>Fill Area.</strong> Stitches a whole area of one color.</li>
+<li><strong>Match Thread</strong> (the eyedropper).</li>
+<li><strong>Hand-Stitched</strong> (a switch).</li>
+<li><strong>Cross.</strong> A full cross: a / leg, then a \ leg over it.</li>
+<li><strong>Half Stitch.</strong> One leg of a cross, / across the block.</li>
+<li><strong>Quarter Stitch.</strong> One short leg, corner to center. Tap the corner it goes in.</li>
+<li><strong>Three-Quarter Stitch.</strong> A half stitch plus a quarter leg. Tap the side of the square it fills.</li>
+<li><strong>French Knot.</strong></li>
+<li><strong>Bead.</strong></li>
+<li><strong>Backstitch.</strong> Outlines on top, hole to hole.</li>
+<li><strong>Specialty Stitches</strong> (the four squares): Double Cross, Algerian Eye, Rhodes, Long-Arm Cross and Upright Cross, in the Stitch Pack.</li>
+<li><strong>Thread meter.</strong></li>
+</ol>
+
+<div class="clear"></div>
+
+The tools at the top work as they do in needlepoint ([stitching screen guide](../stitching-screen/#the-tool-rail)).
 
 Everything except the specialty stitches is free, fractionals included.
 
-The fill tool is called **Fill Area** in cross-stitch (basketweave is a needlepoint method). It stitches a whole area of one color.
+Basketweave is a needlepoint method, so cross-stitch's fill tool is **Fill Area**.
+
+<figure class="phone-shot"><img src="{{ '/assets/img/guide/iphone-floss-zoom.jpg' | relative_url }}" alt="Apple a Day, a cross-stitch chart, zoomed in on iPhone" loading="lazy"><figcaption>Apple a Day on iPhone, zoomed in where the stitching stops: floss crosses over the charted squares, with ¾ stitches on the curve.</figcaption></figure>
 
 ## Tips
 

@@ -8,6 +8,8 @@ Bodkin turns a photo into a design you can stitch, with every color matched to a
 
 ## Turn a photo into a canvas or chart
 
+<figure class="phone-shot"><img src="{{ '/assets/img/guide/iphone-photo.jpg' | relative_url }}" alt="From a Photo on iPhone: a cardinal photo beside its painted canvas and its Appleton threads" loading="lazy"><figcaption>From a Photo: the photo, the painted canvas, and the real thread for each color.</figcaption></figure>
+
 1. On the home screen, tap **From a Photo** (or **Stitch It for Real**, to go straight to the shopping list afterward).
 2. **Choose from Photos** or **Choose a File…**. Pets, flowers and favorite places work well. Simple photos with bold shapes and a few colors stitch up best.
 3. Adjust the pattern. You see the result as you go:
@@ -31,6 +33,10 @@ Have a chart as an image, a grid of colored squares? Choose its image and switch
 Open it from the ⋯ menu in any project, from a project's menu on the home screen (touch and hold), or from the Admire screen.
 
 ### The shopping list
+
+<div class="shot sheet">
+<img src="{{ '/assets/img/guide/shopping.jpg' | relative_url }}" alt="Stitch It for Real's shopping list: Appleton wool shades, how many skeins you own, and Amazon buttons" loading="lazy">
+</div>
 
 - **The canvas or Aida** you need, cut with a margin, and stretcher bars or a hoop. Sizes are in inches or centimetres, whichever your device uses.
 - **Your thread:** choose stranded floss, pearl cotton #3 or #5, Appleton tapestry or crewel wool, or Persian wool. Skein counts follow the thread and number of strands you pick. Wool lists the closest Appleton or Persian shade for each color, and metallics are Kreinik braid sized for the mesh.

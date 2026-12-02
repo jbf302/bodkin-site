@@ -4,17 +4,17 @@ title: The Home Screen
 permalink: /guide/home-screen/
 description: A tour of Bodkin's home screen. Start a needlepoint canvas or cross-stitch chart, open your projects, and find My Stash, the Gallery, settings and Bodkin Pro.
 ---
-<div class="shot">
+<div class="shot portrait">
 <img src="{{ '/assets/img/guide/home.jpg' | relative_url }}" alt="Bodkin's home screen on iPad: buttons along the top, Stitch of the Day, Start Something New cards and Your Hoops" loading="lazy">
-<span class="n" style="left:38.9%;top:5.7%">1</span>
-<span class="n" style="left:52.6%;top:5.7%">2</span>
-<span class="n" style="left:63.8%;top:5.7%">3</span>
-<span class="n" style="left:73.6%;top:5.7%">4</span>
-<span class="n" style="left:78.5%;top:5.7%">5</span>
-<span class="n" style="left:9.8%;top:27.4%">6</span>
-<span class="n" style="left:9.8%;top:50.7%">7</span>
-<span class="n" style="left:8.6%;top:74.2%">8</span>
-<span class="n" style="left:79.6%;top:72%">9</span>
+<span class="n" style="left:28.1%;top:5.9%">1</span>
+<span class="n" style="left:46.4%;top:5.9%">2</span>
+<span class="n" style="left:61.2%;top:5.9%">3</span>
+<span class="n" style="left:74.4%;top:5.9%">4</span>
+<span class="n" style="left:80.7%;top:5.9%">5</span>
+<span class="n" style="left:3.6%;top:27.2%">6</span>
+<span class="n" style="left:3.6%;top:50.3%">7</span>
+<span class="n" style="left:2%;top:73.5%">8</span>
+<span class="n" style="left:82.2%;top:71.6%">9</span>
 </div>
 
 <ol class="keys">
@@ -36,6 +36,8 @@ description: A tour of Bodkin's home screen. Start a needlepoint canvas or cross
 <li><strong>Open File.</strong> Open a <code>.bodkin</code> project, for example one a friend shared or one you backed up in the Files app.</li>
 </ol>
 
-On iPhone the same buttons are there, arranged to fit the narrower screen. The screenshot is from an iPad set to both crafts, so its cards say *Canvases &amp; Charts* and *Start Blank*.
+The screenshots are from a device set to both crafts, so the cards say *Canvases &amp; Charts* and *Start Blank*.
+
+<figure class="phone-shot"><img src="{{ '/assets/img/guide/iphone-home.jpg' | relative_url }}" alt="The home screen on iPhone, scrolled down to Your Hoops" loading="lazy"><figcaption>On iPhone, the same home screen in one column. Open File is the folder button beside Your Hoops.</figcaption></figure>
 
 {% include guide-nav.html %}

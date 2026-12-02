@@ -6,14 +6,14 @@ description: What every button in Bodkin's stitching screen does. The top bar, t
 ---
 This is where you stitch. Here it's a needlepoint canvas on iPad. Cross-stitch looks the same, with a few different stitches on the rail ([see cross-stitch](../cross-stitch/)).
 
-<div class="shot">
-<img src="{{ '/assets/img/guide/stitching.jpg' | relative_url }}" alt="Bodkin's stitching screen on iPad: a whale canvas half stitched, the tool rail on the left, the thread rail along the bottom" loading="lazy">
-<span class="n" style="left:2%;top:2%">1</span>
-<span class="n" style="left:37.5%;top:2%">2</span>
-<span class="n" style="left:79.5%;top:2%">3</span>
-<span class="n" style="left:1.5%;top:8.5%">4</span>
-<span class="n" style="left:25%;top:8.5%">5</span>
-<span class="n" style="left:2.5%;top:84%">6</span>
+<div class="shot portrait">
+<img src="{{ '/assets/img/guide/stitching.jpg' | relative_url }}" alt="Bodkin's stitching screen on iPad: a whale canvas partly stitched, the tool rail on the left, the thread rail along the bottom" loading="lazy">
+<span class="n" style="left:1.8%;top:1.1%">1</span>
+<span class="n" style="left:32.9%;top:0.9%">2</span>
+<span class="n" style="left:72.1%;top:1.1%">3</span>
+<span class="n" style="left:1.8%;top:5.9%">4</span>
+<span class="n" style="left:10.7%;top:13.8%">5</span>
+<span class="n" style="left:2.5%;top:87.8%">6</span>
 </div>
 
 <ol class="keys">
@@ -25,16 +25,18 @@ This is where you stitch. Here it's a needlepoint canvas on iPad. Cross-stitch l
 <li><strong>The thread rail:</strong> your threads (<a href="#the-thread-rail">below</a>).</li>
 </ol>
 
+<figure class="phone-shot"><img src="{{ '/assets/img/guide/iphone-whale-progress.jpg' | relative_url }}" alt="The stitching screen on iPhone" loading="lazy"><figcaption>On iPhone, the same screen with a narrower top bar: Redo and Admire and share are in the ⋯ menu.</figcaption></figure>
+
 ## The top bar
 
 <div class="shot bar">
 <img src="{{ '/assets/img/guide/topbar.jpg' | relative_url }}" alt="The top bar buttons: undo, redo, fit, settings, more, admire" loading="lazy">
-<span class="n" style="left:6.9%;top:82%">1</span>
-<span class="n" style="left:23.1%;top:82%">2</span>
-<span class="n" style="left:39.6%;top:82%">3</span>
-<span class="n" style="left:56.2%;top:82%">4</span>
-<span class="n" style="left:72.7%;top:82%">5</span>
-<span class="n" style="left:89.2%;top:82%">6</span>
+<span class="n" style="left:11.2%;top:85.7%">1</span>
+<span class="n" style="left:27.0%;top:85.7%">2</span>
+<span class="n" style="left:42.3%;top:85.7%">3</span>
+<span class="n" style="left:57.7%;top:85.7%">4</span>
+<span class="n" style="left:73.2%;top:85.7%">5</span>
+<span class="n" style="left:88.4%;top:85.7%">6</span>
 </div>
 
 <ol class="keys">
@@ -50,20 +52,20 @@ This is where you stitch. Here it's a needlepoint canvas on iPad. Cross-stitch l
 
 <div class="shot rail">
 <img src="{{ '/assets/img/guide/rail-stitch.jpg' | relative_url }}" alt="The tool rail on a needlepoint canvas" loading="lazy">
-<span class="n" style="left:72%;top:4.8%">1</span>
-<span class="n" style="left:72%;top:11.6%">2</span>
-<span class="n" style="left:72%;top:18%">3</span>
-<span class="n" style="left:72%;top:24.3%">4</span>
-<span class="n" style="left:72%;top:30.6%">5</span>
-<span class="n" style="left:72%;top:37.7%">6</span>
-<span class="n" style="left:72%;top:44.8%">7</span>
-<span class="n" style="left:72%;top:51%">8</span>
-<span class="n" style="left:72%;top:57.3%">9</span>
-<span class="n" style="left:72%;top:63.6%">10</span>
-<span class="n" style="left:72%;top:69.8%">11</span>
-<span class="n" style="left:72%;top:76%">12</span>
-<span class="n" style="left:72%;top:82.3%">13</span>
-<span class="n" style="left:72%;top:91.4%">14</span>
+<span class="n" style="left:80%;top:4.7%">1</span>
+<span class="n" style="left:80%;top:12.1%">2</span>
+<span class="n" style="left:80%;top:18.5%">3</span>
+<span class="n" style="left:80%;top:24.9%">4</span>
+<span class="n" style="left:80%;top:31.3%">5</span>
+<span class="n" style="left:80%;top:38.6%">6</span>
+<span class="n" style="left:80%;top:46.3%">7</span>
+<span class="n" style="left:80%;top:52.7%">8</span>
+<span class="n" style="left:80%;top:59.0%">9</span>
+<span class="n" style="left:80%;top:65.4%">10</span>
+<span class="n" style="left:80%;top:71.8%">11</span>
+<span class="n" style="left:80%;top:78.2%">12</span>
+<span class="n" style="left:80%;top:84.6%">13</span>
+<span class="n" style="left:80%;top:93.4%">14</span>
 </div>
 
 <ol class="keys">
