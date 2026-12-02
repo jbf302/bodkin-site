@@ -30,7 +30,7 @@ description: Bodkin is a needlepoint and cross-stitch app for iPhone and iPad. S
 
 <div class="features">
 <div class="feature"><h3>Stitch your way</h3><p>Stitch with a fingertip on iPhone or iPad. On iPad, Apple Pencil takes over the stitching as soon as it touches the screen: hover shows the hole you're aiming for, and double-tap switches between needle and unpick.</p></div>
-<div class="feature"><h3>Start anywhere</h3><p>Pick a painted canvas or a cross-stitch chart, turn a photo or a picture of a chart into a pattern, import an .oxs chart file, or design your own on blank canvas or Aida.</p></div>
+<div class="feature"><h3>Start anywhere</h3><p>Pick a painted canvas or a cross-stitch chart, turn a photo or a picture of a chart into a pattern, import a PDF or .oxs chart file, or design your own on blank canvas or Aida.</p></div>
 <div class="feature"><h3>Real threads</h3><p>Photo colors are matched to real threads: Appleton or Persian wool or DMC for needlepoint, DMC floss for cross-stitch. Mark the skeins in My Stash and shopping lists ask only for what's missing.</p></div>
 <div class="feature"><h3>Stitches that feel hand-made</h3><p>Needlepoint's tent, cross, gobelin and French knot are free, and so are cross-stitch's full and half crosses, ¾ and ¼ stitches, backstitch and French knots. Beads are free in both crafts. In Hand-Stitched mode your pull sets each stitch's tension, and Even Tension keeps things neat while you get the feel of it.</p></div>
 <div class="feature"><h3>Design mode</h3><p>Paint a canvas or chart your own design square by square, with draw, erase, fill and pick, in a choice of brush sizes. Swap one thread for another, or merge two, everywhere at once.</p></div>

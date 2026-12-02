@@ -1,10 +1,12 @@
 title: Bodkin
 theme: minima
 description: Bodkin is a needlepoint and cross-stitch app for iPhone and iPad.
-# Set to the App Store link once Bodkin is live; the home page badge becomes a download link.
-app_store_url:
+app_store_url: https://apps.apple.com/us/app/bodkin-stitch-studio/id6822120660
+# Drives Safari's Smart App Banner (_includes/custom-head.html).
+app_store_id: 6822120660
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
 defaults:
   - scope:
       path: ""

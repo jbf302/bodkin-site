@@ -32,7 +32,7 @@ Questions, bugs, or ideas: [bodkin.support@gmail.com](mailto:bodkin.support@gmai
 
 **Needlepoint, cross-stitch or both?** Bodkin asks when you first open it. To change it later, tap the gear on the home screen → I Stitch. Choose Both and each new project asks which craft it is.
 
-**Can I import a chart?** Yes: on the home screen tap Import a Chart and pick an `.oxs` file, the open format chart design programs export. You can also open an `.oxs` file from Files and choose Bodkin.
+**Can I import a chart?** Yes: on the home screen tap Import a Chart and pick a PDF chart or an `.oxs` file, the open format chart design programs export. Bodkin reads PDF charts made by chart programs like MacStitch, KG-Chart and PCStitch on your device. You can also open a PDF or `.oxs` file from Files, Mail or AirDrop and choose Bodkin.
 
 **Tracking a project you're stitching for real:** open a chart or canvas, tap the sliders button → Mode → Track My Stitching, and tap squares to mark them done. Progress & Pace, in the ⋯ menu beside it, shows your pace and a projected finish date.
 
