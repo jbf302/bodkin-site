@@ -60,4 +60,6 @@ Patterns list the **stitch count** (say 112 × 84 stitches) and often the finish
 
 Charts are easier with a way to mark what's done: a highlighter on a printed copy, or a tracking app. [Bodkin tracks a PDF chart square by square]({{ '/cross-stitch-pattern-tracker/' | relative_url }}) on your iPhone or iPad, with a row guide to keep your place, parked threads, and your pace.
 
+Ready to try one? Download a [free pattern]({{ '/free-patterns/' | relative_url }}).
+
 {% include get-app.html %}
