@@ -21,10 +21,14 @@ Most purchased cross-stitch and needlepoint charts arrive as PDFs. Bodkin now re
 - Check the Key lists every thread number found (flagged ones first) so you can fix a misread color before importing.
 - Open a PDF straight into Bodkin from Files, Mail or AirDrop. Your first imported chart file is free.
 
+How it works: [Import a PDF or .oxs chart]({{ '/guide/import-a-chart/' | relative_url }}).
+
 ### More tools in Design mode
 - Shapes, mirror drawing and selection (Bodkin Pro): draw lines, rectangles and ovals; paint mirrored left-to-right, top-to-bottom or in all four corners; select an area or color to move, copy, paste, flip, turn or delete.
 - Canvas Size: change the mesh or Aida count after creating a canvas, resize it from any edge or corner, or crop away the bare border around your design.
 - Trace a Photo: lay a reference photo over your canvas at faint, medium or strong opacity and paint right over it.
+
+See the [Design mode guide]({{ '/guide/design-mode/' | relative_url }}).
 
 ### Better photo conversion
 Photo-to-canvas conversion now gives more of its color budget to where people look, smooths noisy textures while keeping edges sharp, and keeps eyes intact on portraits and pets.
@@ -33,6 +37,8 @@ Photo-to-canvas conversion now gives more of its color budget to where people lo
 - Plan decorative stitches right on your design: in Design mode, pick Stitch Guide to assign stitches to any color area or brush individual squares (requires the Stitch Pack or Bodkin Pro).
 - Unworked squares show a faint preview of the stitch motif, and the needle follows the guide as you stitch. Without the Stitch Pack, the base stitch still counts as done.
 - Sailboat, Rainbow and Lighthouse now include built-in stitch guides to try out right away.
+
+See [stitch guides]({{ '/guide/design-mode/#stitch-guides' | relative_url }}) in the Design mode guide.
 
 ## Version 1.3
 
