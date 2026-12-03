@@ -3,7 +3,7 @@ layout: page
 title: Bodkin Privacy Policy
 permalink: /privacy/
 ---
-Last updated: November 4, 2026
+Last updated: December 2, 2026
 
 Bodkin is a needlepoint and cross-stitch app for iPhone and iPad. It has no accounts and doesn't collect, track, or sell your data.
 
@@ -17,7 +17,7 @@ Nothing. The developer receives no analytics, crash reports, or personal informa
 
 ## Third parties
 - **Purchases:** the optional Bodkin Pro and Stitch Pack are one-time purchases made through Apple. Apple handles payment; we never see your payment details.
-- **Shopping links:** the shopping list opens Amazon in your browser. Amazon's own privacy policy applies once you leave the app.
+- **Shopping links:** the shopping list opens Amazon in your browser using affiliate links; Bodkin receives no personal purchase data from Amazon. As an Amazon Associate I earn from qualifying purchases. Amazon's own privacy policy applies once you leave the app.
 
 ## Children
 Bodkin doesn't knowingly collect data from anyone, including children.
