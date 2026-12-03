@@ -12,7 +12,7 @@ description: Bodkin is a needlepoint and cross-stitch app for iPhone and iPad. S
   <video src="{{ '/assets/video/stitch.mp4' | relative_url }}" poster="{{ '/assets/video/stitch-poster.jpg' | relative_url }}" autoplay loop muted playsinline aria-label="Stitching a whale canvas in Bodkin"></video>
 </section>
 
-{% assign shots = "01-stitch,02-wool,03-canvases,04-finish,05-for-real,06-learn" | split: "," %}
+{% assign shots = "01-photo,02-track,03-design,04-floss,05-for-real,06-unwind,07-learn" | split: "," %}
 
 <h2 class="gallery-title">On iPhone</h2>
 <div class="gallery gallery-phone">
@@ -21,7 +21,7 @@ description: Bodkin is a needlepoint and cross-stitch app for iPhone and iPad. S
 </div>
 
 <h2 class="gallery-title">On iPad</h2>
-<div class="gallery">
+<div class="gallery gallery-pad">
 {% for s in shots %}<a href="{{ '/assets/img/ipad/' | append: s | append: '.jpg' | relative_url }}"><img src="{{ '/assets/img/ipad/' | append: s | append: '-thumb.jpg' | relative_url }}" alt="Bodkin on iPad, screenshot {{ forloop.index }}" loading="lazy"></a>
 {% endfor %}
 </div>

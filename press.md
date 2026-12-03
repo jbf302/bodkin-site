@@ -16,7 +16,7 @@ Feel free to use these when writing about Bodkin. Contact: [bodkin.support@gmail
 
 ## Screenshots
 
-{% assign shots = "01-stitch,02-wool,03-canvases,04-finish,05-for-real,06-learn" | split: "," %}
+{% assign shots = "01-photo,02-track,03-design,04-floss,05-for-real,06-unwind,07-learn" | split: "," %}
 
 **iPhone** (6.9", 1320 × 2868 PNG)
 
@@ -25,9 +25,9 @@ Feel free to use these when writing about Bodkin. Contact: [bodkin.support@gmail
 {% endfor %}
 </div>
 
-**iPad** (13", 2064 × 2752 PNG)
+**iPad** (13", 2752 × 2064 PNG)
 
-<div class="kit">
+<div class="kit pad">
 {% for s in shots %}<figure><a href="{{ '/assets/press/screenshots/ipad/' | append: s | append: '.png' | relative_url }}"><img src="{{ '/assets/img/ipad/' | append: s | append: '-thumb.jpg' | relative_url }}" alt="Bodkin on iPad, screenshot {{ forloop.index }}" loading="lazy"></a><figcaption>{{ s | slice: 3, 20 | replace: "-", " " | capitalize }} (PNG)</figcaption></figure>
 {% endfor %}
 </div>
