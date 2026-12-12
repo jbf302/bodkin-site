@@ -33,6 +33,7 @@ New to the lingo? Read [what mesh and Aida count mean]({{ '/learn/what-is-mesh-a
 
 Tapestry needles have a blunt tip that glides between threads instead of splitting them. Higher number = finer needle.
 
+<div class="table-wrap">
 <table class="ref">
 <tr><th>Needlepoint</th><th>Needle</th><th>Cross-stitch</th><th>Needle</th></tr>
 <tr><td>10 mesh</td><td>18</td><td>11 count</td><td>22</td></tr>
@@ -40,6 +41,7 @@ Tapestry needles have a blunt tip that glides between threads instead of splitti
 <tr><td>18 mesh</td><td>22</td><td>16–18 count</td><td>26</td></tr>
 <tr><td></td><td></td><td>20 count and finer</td><td>28</td></tr>
 </table>
+</div>
 
 ## Frames &amp; hoops
 

@@ -58,6 +58,7 @@ A full cross takes roughly twice the thread of a half stitch.
 
 ## Usual strands for your mesh
 
+<div class="table-wrap">
 <table class="ref">
 <tr><th>Thread</th><th>10 mesh</th><th>12–14 mesh</th><th>18 mesh</th></tr>
 <tr><td>Appleton tapestry wool</td><td>1</td><td>1</td><td>too thick</td></tr>
@@ -66,6 +67,7 @@ A full cross takes roughly twice the thread of a half stitch.
 <tr><td>DMC pearl cotton</td><td>#3, 2 strands</td><td>#3, 1 strand</td><td>#5, 1 strand</td></tr>
 <tr><td>DMC stranded floss</td><td>12*</td><td>8*</td><td>6</td></tr>
 </table>
+</div>
 
 *\*You can stitch coarse needlepoint canvas with 8–12 strands of stranded floss, though most stitchers reach for wool or #3 pearl cotton so they're not wrangling a thick bundle of strands.*
 
