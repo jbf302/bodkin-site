@@ -8,6 +8,7 @@ Flip over two needlepoint canvases that look identical from the front and you mi
 
 <figure class="diagram"><img src="{{ '/assets/img/learn/tent-backs.svg' | relative_url }}" alt="The back of the canvas for each tent stitch: a woven grid for basketweave, long slants for continental, short upright stitches for half cross" loading="lazy"><figcaption>From the back: each method leaves its own signature pattern.</figcaption></figure>
 
+<div class="table-wrap">
 <table class="ref">
 <tr><th></th><th>Basketweave</th><th>Continental</th><th>Half cross</th></tr>
 <tr><th>Worked in</th><td>Diagonal rows, alternating up and down</td><td>Horizontal (or vertical) rows</td><td>Horizontal rows</td></tr>
@@ -17,6 +18,7 @@ Flip over two needlepoint canvases that look identical from the front and you mi
 <tr><th>Hard-wearing</th><td>Most</td><td>Good</td><td>Least</td></tr>
 <tr><th>Best for</th><td>Backgrounds and any larger area</td><td>Outlines, lettering, single rows, narrow spots</td><td>Framed pieces on interlock canvas</td></tr>
 </table>
+</div>
 
 ## Basketweave
 
