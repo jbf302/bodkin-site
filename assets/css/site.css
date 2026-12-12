@@ -1,11 +1,16 @@
-:root{--ink:#2b2433;--sun:#f4d35f;--cream:#fbf6e9;--teal:#0f7b6c;--muted:#5d5566}
+:root{--ink:#2b2433;--sun:#f4d35f;--cream:#fbf6e9;--teal:#0f7b6c;--muted:#5d5566;--link:var(--teal);--link-visited:#0a5449;--link-hover:var(--ink)}
+a{color:var(--link);text-decoration:underline;text-underline-offset:2px}
+a:visited{color:var(--link-visited)}
+a:hover,a:focus-visible{color:var(--link-hover)}
+.site-title,.site-title:visited,.site-nav .page-link,.site-nav .page-link:visited{text-decoration:none}
+.footer-col-wrapper{color:var(--muted)}
 .wrapper{max-width:1000px}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;background:var(--sun);border-radius:20px;padding:2.5rem;margin:1rem 0 2.5rem}
 .hero h1{font-size:2.6rem;line-height:1.1;margin:0 0 .6rem;color:var(--ink)}
 .hero p{color:var(--ink);font-size:1.15rem;margin:0 0 1.2rem}
 .hero video,.hero img{width:100%;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
-.badge{display:inline-block;background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-weight:600;text-decoration:none}
-.badge:hover{text-decoration:none;opacity:.9}
+.badge,.badge:visited{display:inline-block;background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-weight:600;text-decoration:none}
+.badge:hover,.badge:focus-visible{color:#fff;text-decoration:none;opacity:.9}
 .gallery{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.8rem;margin-bottom:2rem}
 .gallery a{flex:0 0 min(300px,70%);scroll-snap-align:start}
 .gallery img{width:100%;border-radius:12px;display:block}
@@ -34,8 +39,8 @@
 .keys>li::before{content:counter(k);position:absolute;left:-2.1rem;top:.1rem;min-width:1.5rem;height:1.5rem;border-radius:.75rem;background:var(--teal);color:#fff;font-size:.8rem;font-weight:700;line-height:1.5rem;text-align:center}
 .clear{clear:both}
 .guides{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:1rem 0 2rem}
-.guides a{display:block;background:var(--cream);border-radius:14px;padding:1.1rem;color:var(--ink);text-decoration:none}
-.guides a:hover{text-decoration:none;box-shadow:0 0 0 2px var(--sun)}
+.guides a,.guides a:visited{display:block;background:var(--cream);border-radius:14px;padding:1.1rem;color:var(--ink);text-decoration:none}
+.guides a:hover,.guides a:focus-visible{color:var(--ink);text-decoration:none;box-shadow:0 0 0 2px var(--sun)}
 .guides strong{display:block;font-size:1.05rem;margin-bottom:.3rem}
 .guides span{color:var(--muted);font-size:.93rem}
 .guide-nav{margin-top:2.5rem;padding-top:1rem;border-top:1px solid #e6dfcf;font-size:.95rem}
@@ -65,7 +70,8 @@ table.ref th{background:var(--cream)}
 .pattern img{width:100%;height:auto;display:block;border-radius:6px;image-rendering:pixelated}
 .pattern figcaption{display:flex;flex-direction:column;gap:.2rem;margin-top:.6rem;font-size:.92rem}
 .pattern figcaption span{color:var(--muted)}.pattern .meta{font-size:.82rem}
-.pattern .dl{align-self:flex-start;margin-top:.4rem;background:var(--teal);color:#fff;padding:.35rem .8rem;border-radius:8px;font-weight:600;text-decoration:none}
+.pattern .dl,.pattern .dl:visited{align-self:flex-start;margin-top:.4rem;background:var(--teal);color:#fff;padding:.35rem .8rem;border-radius:8px;font-weight:600;text-decoration:none}
+.pattern .dl:hover,.pattern .dl:focus-visible{color:#fff;text-decoration:none}
 .diagram{margin:1.2rem 0 1.6rem}.diagram img{width:100%;height:auto;display:block;border:1px solid #eee5d3;border-radius:12px;background:#fff}.diagram figcaption{font-size:.88rem;color:var(--muted);margin-top:.4rem}
 
 /* App icon beside the site name in the top bar. */
