@@ -11,8 +11,8 @@ Every design pulls double duty: work each square as a **full cross on Aida** for
 <div class="patterns">
 {% for p in site.data.patterns %}
 <figure class="pattern">
-<a href="{{ '/assets/patterns/' | append: p.id | append: '.pdf' | relative_url }}"><img src="{{ '/assets/img/patterns/' | append: p.id | append: '.svg' | relative_url }}" alt="{{ p.name }} pattern preview" loading="lazy"></a>
-<figcaption><strong>{{ p.name }}</strong><span>{{ p.blurb }}</span><span class="meta">{{ p.width }} × {{ p.height }} stitches · {{ p.colors }} colors · {{ p.width | divided_by: 14.0 | round: 1 }} × {{ p.height | divided_by: 14.0 | round: 1 }} in on 14 count</span><a class="dl" href="{{ '/assets/patterns/' | append: p.id | append: '.pdf' | relative_url }}" download>Download PDF</a></figcaption>
+<img src="{{ '/assets/img/patterns/' | append: p.id | append: '.svg' | relative_url }}" alt="{{ p.name }} cross-stitch and needlepoint pattern preview" loading="lazy">
+<figcaption><strong>{{ p.name }}</strong><span>{{ p.blurb }}</span><span class="meta">{{ p.width }} × {{ p.height }} stitches · {{ p.colors }} colors · {{ p.width | divided_by: 14.0 | round: 1 }} × {{ p.height | divided_by: 14.0 | round: 1 }} in on 14 count</span><a class="dl" href="{{ '/assets/patterns/' | append: p.id | append: '.pdf' | relative_url }}" download>Download {{ p.name }} PDF</a></figcaption>
 </figure>
 {% endfor %}
 </div>

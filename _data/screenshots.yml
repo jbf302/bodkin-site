@@ -1,0 +1,28 @@
+- slug: 01-photo
+  headline: "Your photo, stitched."
+  description: "From a Photo screen converting a cardinal photo into a painted canvas with matched threads"
+  label: "Photo to canvas"
+- slug: 02-track
+  headline: "Track your real projects."
+  description: "Lighthouse chart at 41% progress with completed stitch marks and row guide"
+  label: "Track real projects"
+- slug: 03-design
+  headline: "Or design your own."
+  description: "Design mode canvas showing a strawberry pattern in progress with stitch tools"
+  label: "Design mode"
+- slug: 04-floss
+  headline: "See it in real floss and wool."
+  description: "Close-up of red cross-stitch floss on Aida fabric in the Apple a Day chart"
+  label: "Floss and wool texture"
+- slug: 05-for-real
+  headline: "Buy just what you need."
+  description: "Stitch It for Real shopping list with Appleton wool skein counts and yardage"
+  label: "Stitch It for Real shopping list"
+- slug: 06-unwind
+  headline: "Or just stitch and unwind."
+  description: "Spouting Whale needlepoint canvas stitched in blue and white wool on mesh"
+  label: "Stitch and unwind"
+- slug: 07-learn
+  headline: "Needlepoint and cross-stitch."
+  description: "Stitching 101 screen with the Practice Hoop lesson and app feature guides"
+  label: "Stitching 101 lessons"

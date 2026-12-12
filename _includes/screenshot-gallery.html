@@ -1,0 +1,18 @@
+{%- if include.device == "ipad" -%}
+{%- assign device_name = "iPad" -%}
+{%- assign device_class = "pad" -%}
+{%- else -%}
+{%- assign device_name = "iPhone" -%}
+{%- assign device_class = "phone" -%}
+{%- endif -%}
+{%- if include.mode == "press" -%}
+<div class="kit {{ device_class }}">
+{% for s in site.data.screenshots %}<figure><a href="{{ '/assets/press/screenshots/' | append: include.device | append: '/' | append: s.slug | append: '.png' | relative_url }}"><img src="{{ '/assets/img/' | append: include.device | append: '/' | append: s.slug | append: '-thumb.jpg' | relative_url }}" alt="Bodkin on {{ device_name }}: {{ s.headline }} {{ s.description }} (download full-resolution PNG)" loading="lazy"></a><figcaption>{{ s.label }} (PNG)</figcaption></figure>
+{% endfor %}
+</div>
+{%- else -%}
+<div class="gallery gallery-{{ device_class }}">
+{% for s in site.data.screenshots %}<a href="{{ '/assets/img/' | append: include.device | append: '/' | append: s.slug | append: '.jpg' | relative_url }}"><img src="{{ '/assets/img/' | append: include.device | append: '/' | append: s.slug | append: '-thumb.jpg' | relative_url }}" alt="Bodkin on {{ device_name }}: {{ s.headline }} {{ s.description }} (open full screenshot)" loading="lazy"></a>
+{% endfor %}
+</div>
+{%- endif -%}
