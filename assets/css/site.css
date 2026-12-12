@@ -3,7 +3,12 @@
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;background:var(--sun);border-radius:20px;padding:2.5rem;margin:1rem 0 2.5rem}
 .hero h1{font-size:2.6rem;line-height:1.1;margin:0 0 .6rem;color:var(--ink)}
 .hero p{color:var(--ink);font-size:1.15rem;margin:0 0 1.2rem}
-.hero video,.hero img{width:100%;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.hero video,.hero img{width:100%;display:block;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.hero-media{display:flex;flex-direction:column;align-items:flex-end;gap:.75rem}
+.hero-video-toggle{display:inline-flex;align-items:center;gap:.45rem;min-width:44px;min-height:36px;padding:.45rem .85rem;border:0;border-radius:12px;background:var(--ink);color:#fff;font:inherit;font-size:.85rem;font-weight:600;line-height:1.2;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.hero-video-toggle:hover{opacity:.9}
+.hero-video-toggle:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.hero-video-toggle svg{fill:currentColor;flex-shrink:0}
 .badge{display:inline-block;background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-weight:600;text-decoration:none}
 .badge:hover{text-decoration:none;opacity:.9}
 .gallery{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.8rem;margin-bottom:2rem}
