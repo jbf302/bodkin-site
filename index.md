@@ -9,7 +9,10 @@ description: Bodkin is a needlepoint and cross-stitch app for iPhone and iPad. S
     <p>Thread a needle and settle into a rhythm—plump wool over needlepoint canvas or neat little crosses on Aida, matched to real DMC, Appleton, and Persian shades. Stitch with a fingertip or Apple Pencil, track a real-life chart, or turn a photo into your next project. No accounts, no ads, no tracking.</p>
     {% if site.app_store_url %}<a class="badge" href="{{ site.app_store_url }}">Download on the App Store</a>{% else %}<span class="badge">Coming soon to the App Store</span>{% endif %}
   </div>
-  <video src="{{ '/assets/video/stitch.mp4' | relative_url }}" poster="{{ '/assets/video/stitch-poster.jpg' | relative_url }}" autoplay loop muted playsinline aria-label="Stitching a whale canvas in Bodkin"></video>
+  <div class="hero-media">
+    <video id="hero-video" src="{{ '/assets/video/stitch.mp4' | relative_url }}" poster="{{ '/assets/video/stitch-poster.jpg' | relative_url }}" loop muted playsinline aria-label="Stitching a whale canvas in Bodkin"></video>
+    <button type="button" class="hero-video-toggle" aria-controls="hero-video" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14" focusable="false"><rect x="3" y="2.5" width="3.5" height="11" rx="1"></rect><rect x="9.5" y="2.5" width="3.5" height="11" rx="1"></rect></svg><span>Pause video</span></button>
+  </div>
 </section>
 
 {% assign shots = "01-photo,02-track,03-design,04-floss,05-for-real,06-unwind,07-learn" | split: "," %}
@@ -52,3 +55,5 @@ description: Bodkin is a needlepoint and cross-stitch app for iPhone and iPad. S
 Turn a [photo into a needlepoint canvas or cross-stitch pattern]({{ '/photo-to-needlepoint/' | relative_url }}), [track a cross-stitch pattern]({{ '/cross-stitch-pattern-tracker/' | relative_url }}) you're stitching for real, or [learn needlepoint and cross-stitch]({{ '/learn-needlepoint/' | relative_url }}) from scratch. Download [free patterns]({{ '/free-patterns/' | relative_url }}) to stitch for real. The [Learn]({{ '/learn/' | relative_url }}) pages have free how-tos and thread and canvas size calculators.
 
 New to Bodkin? The [guide]({{ '/guide/' | relative_url }}) shows what every button does. What's in the latest version? See [what's new]({{ '/whats-new/' | relative_url }}). Press or creator? Grab images and video from the [press kit]({{ '/press/' | relative_url }}). Need help? See [support]({{ '/support/' | relative_url }}).
+
+<script src="{{ '/assets/js/hero-video.js' | relative_url }}" defer></script>
