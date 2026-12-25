@@ -1,0 +1,3 @@
+{%- comment -%} The App Store link, tagged so App Analytics shows which page sent the download. Plain until app_store_provider is set in _config.yml. {%- endcomment -%}
+{%- assign slug = page.url | split: "/" | last | replace: ".html", "" | default: "home" | truncate: 25, "" -%}
+{{ site.app_store_url }}{% if site.app_store_provider %}?pt={{ site.app_store_provider }}&amp;ct=site-{{ slug }}&amp;mt=8{% endif %}
