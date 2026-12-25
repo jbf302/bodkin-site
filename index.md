@@ -7,7 +7,7 @@ description: Bodkin is a needlepoint and cross-stitch app for iPhone and iPad. S
   <div>
     <h1>Needlepoint and cross-stitch, right in your hands.</h1>
     <p>Thread a needle and settle into a rhythm—plump wool over needlepoint canvas or neat little crosses on Aida, matched to real DMC, Appleton, and Persian shades. Stitch with a fingertip or Apple Pencil, track a real-life chart, or turn a photo into your next project. No accounts, no ads, no tracking.</p>
-    {% if site.app_store_url %}<a class="badge" href="{{ site.app_store_url }}">Download on the App Store</a>{% else %}<span class="badge">Coming soon to the App Store</span>{% endif %}
+    {% if site.app_store_url %}<a class="badge" href="{% include app-url.html %}">Download on the App Store</a>{% else %}<span class="badge">Coming soon to the App Store</span>{% endif %}
   </div>
   <video src="{{ '/assets/video/stitch.mp4' | relative_url }}" poster="{{ '/assets/video/stitch-poster.jpg' | relative_url }}" autoplay loop muted playsinline aria-label="Stitching a whale canvas in Bodkin"></video>
 </section>
